@@ -3,26 +3,26 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-01T01:10:32.950Z",
-  "sourceUpdatedAt": "2026-11-30T19:24:48.000Z",
+  "fetchedAt": "2026-12-01T18:43:11.854Z",
+  "sourceUpdatedAt": "2026-12-01T17:14:35.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-11-30T15:59:59.000Z",
+    "end": "2026-12-01T15:59:59.000Z",
     "includingToday": false
   },
   "accountStart": "2026-09-09",
   "start": "2026-09-09",
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "allTime": {
     "categories": [
       {
         "name": "AI Coding",
-        "seconds": 464118.08
+        "seconds": 474089.915
       },
       {
         "name": "Coding",
-        "seconds": 50892.476
+        "seconds": 52481.146
       },
       {
         "name": "Building",
@@ -36,21 +36,25 @@
     "editors": [
       {
         "name": "Codex Vscode",
-        "seconds": 394880.634531
+        "seconds": 402686.040531
       },
       {
         "name": "VS Code",
-        "seconds": 76047.029
+        "seconds": 79094.159
       },
       {
         "name": "Codex CLI",
-        "seconds": 45198.154469
+        "seconds": 45236.298469
+      },
+      {
+        "name": "Antigravity Desktop",
+        "seconds": 669.825
       }
     ],
     "languages": [
       {
         "name": "Other",
-        "seconds": 148665.285
+        "seconds": 157884.091
       },
       {
         "name": "Python",
@@ -62,11 +66,11 @@
       },
       {
         "name": "TeX",
-        "seconds": 47990.574
+        "seconds": 49350.694
       },
       {
         "name": "C++",
-        "seconds": 41332.813
+        "seconds": 42314.392
       },
       {
         "name": "TypeScript",
@@ -148,7 +152,7 @@
       },
       {
         "name": "practice",
-        "seconds": 40545.217
+        "seconds": 41526.796
       },
       {
         "name": "有机",
@@ -164,7 +168,7 @@
       },
       {
         "name": "仪器分析实验",
-        "seconds": 29114.842
+        "seconds": 30447.367
       },
       {
         "name": "生化（一）",
@@ -176,11 +180,11 @@
       },
       {
         "name": "new-chat",
-        "seconds": 16452.296
+        "seconds": 19840.294
       },
       {
         "name": "Unknown Project",
-        "seconds": 13605.572
+        "seconds": 14965.692
       },
       {
         "name": "马原",
@@ -204,7 +208,7 @@
       },
       {
         "name": "new-chat-2",
-        "seconds": 7910.123
+        "seconds": 8375.204
       },
       {
         "name": "生化实验",
@@ -263,6 +267,10 @@
         "seconds": 2724.632
       },
       {
+        "name": "https-github-com-anefzaoui-misterdownloadmanager-https",
+        "seconds": 2578.923
+      },
+      {
         "name": "mods-demo",
         "seconds": 2456.177
       },
@@ -311,12 +319,20 @@
         "seconds": 1210.445
       },
       {
+        "name": "antigravity-acp",
+        "seconds": 1041.685
+      },
+      {
         "name": "wode",
         "seconds": 935.166
       },
       {
         "name": "alphafold-2",
         "seconds": 884.048
+      },
+      {
+        "name": "永停滴定法测定磺胺嘧啶原料药的含量.tex",
+        "seconds": 858.725
       },
       {
         "name": "wa",
@@ -357,10 +373,6 @@
       {
         "name": "rectangle",
         "seconds": 456.895
-      },
-      {
-        "name": "antigravity-acp",
-        "seconds": 446.131
       },
       {
         "name": "cpp",
@@ -494,30 +506,30 @@
     "operatingSystems": [
       {
         "name": "Windows",
-        "seconds": 516125.818
+        "seconds": 527686.323
       }
     ],
-    "totalSeconds": 516125.818,
+    "totalSeconds": 527686.323,
     "ai": {
       "ai_additions": 97262,
       "ai_deletions": 1127,
       "human_additions": 953,
-      "human_deletions": 498,
-      "ai_input_tokens": 79313069,
-      "ai_output_tokens": 11040861,
-      "ai_sessions": 489,
-      "ai_prompt_events_total": 1539,
-      "ai_prompt_length_avg": 2091,
-      "ai_prompt_length_avg_per_session": 3705,
+      "human_deletions": 922,
+      "ai_input_tokens": 80761113,
+      "ai_output_tokens": 11111792,
+      "ai_sessions": 495,
+      "ai_prompt_events_total": 1584,
+      "ai_prompt_length_avg": 2055,
+      "ai_prompt_length_avg_per_session": 3687,
       "ai_prompt_length_median_per_session": 3230,
       "ai_prompt_events_avg_per_session": 3,
       "ai_prompt_events_median_per_session": 2,
-      "ai_model_total_cost": 3142.005039,
+      "ai_model_total_cost": 3147.97072,
       "models": [
         {
           "name": "GPT",
           "lines": 77269,
-          "cost": 1986.912126,
+          "cost": 1992.72097,
           "input_tokens": null,
           "output_tokens": null,
           "cached_input_tokens": null
@@ -534,6 +546,14 @@
           "name": "Vscode",
           "lines": 298,
           "cost": 9.132768,
+          "input_tokens": null,
+          "output_tokens": null,
+          "cached_input_tokens": null
+        },
+        {
+          "name": "Gemini",
+          "lines": 0,
+          "cost": 0.156837,
           "input_tokens": null,
           "output_tokens": null,
           "cached_input_tokens": null
@@ -5946,7 +5966,7 @@
     },
     {
       "date": "2026-11-26",
-      "fetchedAt": "2026-12-01T01:10:32.950Z",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6043,7 +6063,7 @@
     },
     {
       "date": "2026-11-27",
-      "fetchedAt": "2026-12-01T01:10:32.950Z",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6144,7 +6164,7 @@
     },
     {
       "date": "2026-11-28",
-      "fetchedAt": "2026-12-01T01:10:32.950Z",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6253,7 +6273,7 @@
     },
     {
       "date": "2026-11-29",
-      "fetchedAt": "2026-12-01T01:10:32.950Z",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6342,7 +6362,7 @@
     },
     {
       "date": "2026-11-30",
-      "fetchedAt": "2026-12-01T01:10:32.950Z",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6487,72 +6507,221 @@
     },
     {
       "date": "2026-12-01",
-      "fetchedAt": "2026-12-01T01:10:32.950Z",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
       "categories": [
         {
-          "name": "Coding",
-          "seconds": 981.579
+          "name": "AI Coding",
+          "seconds": 9971.835
         },
         {
-          "name": "AI Coding",
-          "seconds": 595.554
+          "name": "Coding",
+          "seconds": 1588.67
         }
       ],
       "editors": [
         {
-          "name": "VS Code",
-          "seconds": 981.579
+          "name": "Codex Vscode",
+          "seconds": 7805.406
         },
         {
-          "name": "Codex Vscode",
-          "seconds": 595.554
+          "name": "VS Code",
+          "seconds": 3047.13
+        },
+        {
+          "name": "Antigravity Desktop",
+          "seconds": 669.825
+        },
+        {
+          "name": "Codex CLI",
+          "seconds": 38.144
         }
       ],
       "languages": [
         {
-          "name": "C++",
-          "seconds": 981.579
+          "name": "Other",
+          "seconds": 9218.806
         },
         {
-          "name": "Other",
-          "seconds": 595.554
+          "name": "TeX",
+          "seconds": 1360.12
+        },
+        {
+          "name": "C++",
+          "seconds": 981.579
         }
       ],
       "projects": [
+        {
+          "name": "new-chat",
+          "seconds": 3387.998
+        },
+        {
+          "name": "https-github-com-anefzaoui-misterdownloadmanager-https",
+          "seconds": 2578.923
+        },
+        {
+          "name": "Unknown Project",
+          "seconds": 1360.12
+        },
+        {
+          "name": "仪器分析实验",
+          "seconds": 1332.525
+        },
         {
           "name": "practice",
           "seconds": 981.579
         },
         {
+          "name": "永停滴定法测定磺胺嘧啶原料药的含量.tex",
+          "seconds": 858.725
+        },
+        {
           "name": "antigravity-acp",
           "seconds": 595.554
+        },
+        {
+          "name": "new-chat-2",
+          "seconds": 465.081
+        },
+        {
+          "name": "永停滴定法测定磺胺嘧啶原料药的含量_手写留空版.tex",
+          "seconds": 0
         }
       ],
       "operatingSystems": [
         {
           "name": "Windows",
-          "seconds": 1577.133
+          "seconds": 11560.505
         }
       ],
-      "totalSeconds": 1577.133,
+      "totalSeconds": 11560.505,
       "ai": {
         "ai_additions": 0,
         "ai_deletions": 0,
         "human_additions": 0,
-        "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_sessions": 1,
-        "ai_prompt_events_total": 0,
-        "ai_prompt_length_avg": 0,
-        "ai_prompt_length_avg_per_session": 0,
-        "ai_prompt_length_median_per_session": 0,
-        "ai_prompt_events_avg_per_session": 0,
-        "ai_prompt_events_median_per_session": 0,
-        "ai_model_total_cost": 0,
+        "human_deletions": 424,
+        "ai_input_tokens": 1448044,
+        "ai_output_tokens": 70931,
+        "ai_sessions": 6,
+        "ai_prompt_events_total": 45,
+        "ai_prompt_length_avg": 814,
+        "ai_prompt_length_avg_per_session": 2189,
+        "ai_prompt_length_median_per_session": 1067,
+        "ai_prompt_events_avg_per_session": 8,
+        "ai_prompt_events_median_per_session": 8,
+        "ai_model_total_cost": 5.965681,
         "models": [
           {
             "name": "GPT",
+            "lines": 0,
+            "cost": 5.808844,
+            "input_tokens": 1415025,
+            "output_tokens": 67079,
+            "cached_input_tokens": 23080064
+          },
+          {
+            "name": "Gemini",
+            "lines": 0,
+            "cost": 0.156837,
+            "input_tokens": 33019,
+            "output_tokens": 3852,
+            "cached_input_tokens": 0
+          },
+          {
+            "name": "Codex-Vscode",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "fetchedAt": "2026-12-01T18:43:11.854Z",
+      "categories": [
+        {
+          "name": "Coding",
+          "seconds": 2823.908
+        },
+        {
+          "name": "AI Coding",
+          "seconds": 1267.762
+        },
+        {
+          "name": "Writing Docs",
+          "seconds": 3.081
+        }
+      ],
+      "editors": [
+        {
+          "name": "VS Code",
+          "seconds": 3126.968
+        },
+        {
+          "name": "Codex Vscode",
+          "seconds": 957.904
+        },
+        {
+          "name": "Codex CLI",
+          "seconds": 9.879
+        }
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "seconds": 3108.164
+        },
+        {
+          "name": "Markdown",
+          "seconds": 986.587
+        }
+      ],
+      "projects": [
+        {
+          "name": "practice",
+          "seconds": 2839.191
+        },
+        {
+          "name": "计概A",
+          "seconds": 1255.56
+        }
+      ],
+      "operatingSystems": [
+        {
+          "name": "Windows",
+          "seconds": 4094.751
+        }
+      ],
+      "totalSeconds": 4094.751,
+      "ai": {
+        "ai_additions": 60,
+        "ai_deletions": 10,
+        "human_additions": 36,
+        "human_deletions": 18,
+        "ai_input_tokens": 52725,
+        "ai_output_tokens": 6556,
+        "ai_sessions": 1,
+        "ai_prompt_events_total": 4,
+        "ai_prompt_length_avg": 2893,
+        "ai_prompt_length_avg_per_session": 2893,
+        "ai_prompt_length_median_per_session": 2893,
+        "ai_prompt_events_avg_per_session": 4,
+        "ai_prompt_events_median_per_session": 4,
+        "ai_model_total_cost": 0.222725,
+        "models": [
+          {
+            "name": "GPT",
+            "lines": 70,
+            "cost": 0.222725,
+            "input_tokens": 52725,
+            "output_tokens": 6556,
+            "cached_input_tokens": 517136
+          },
+          {
+            "name": "Codex-Vscode",
             "lines": 0,
             "cost": 0,
             "input_tokens": 0,
@@ -6564,35 +6733,6 @@
     }
   ],
   "hourly": [
-    {
-      "date": "2026-11-25",
-      "hours": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        403.087,
-        3226.825,
-        458.318,
-        3600,
-        3600,
-        1625.235,
-        1011.841
-      ]
-    },
     {
       "date": "2026-11-26",
       "hours": [
@@ -6753,6 +6893,35 @@
         0,
         0,
         0,
+        1484.681,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2595.4089999999997,
+        649,
+        2299.5249999999996,
+        2131.187,
+        823.57,
+        0
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "hours": [
+        1700.808,
+        2393.943,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6774,7 +6943,7 @@
       "targetSeconds": 10800,
       "period": "day",
       "status": "pending",
-      "actualSeconds": 1577.133,
+      "actualSeconds": 4094.751,
       "periodTarget": 10800
     }
   ],
