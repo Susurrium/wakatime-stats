@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:47:53.054Z",
-  "sourceUpdatedAt": "2026-12-01T17:14:35.000Z",
+  "generatedAt": "2026-12-03T17:56:34.455Z",
+  "sourceUpdatedAt": "2026-12-02T19:26:36.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-01T15:59:59.000Z",
+    "end": "2026-12-02T15:59:59.000Z",
     "includingToday": false
   },
   "sources": {
@@ -167,7 +167,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -255,7 +255,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -299,7 +299,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -343,7 +343,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -387,13 +387,13 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
           "size": "wide",
           "width": 800,
-          "height": 3750,
+          "height": 3790,
           "svg": "charts/projects/all-time.light.wide.svg",
           "png": "charts/projects/all-time.light.wide.png"
         },
@@ -401,7 +401,7 @@
           "theme": "light",
           "size": "compact",
           "width": 400,
-          "height": 3750,
+          "height": 3790,
           "svg": "charts/projects/all-time.light.compact.svg",
           "png": "charts/projects/all-time.light.compact.png"
         },
@@ -409,7 +409,7 @@
           "theme": "dark",
           "size": "wide",
           "width": 800,
-          "height": 3750,
+          "height": 3790,
           "svg": "charts/projects/all-time.dark.wide.svg",
           "png": "charts/projects/all-time.dark.wide.png"
         },
@@ -417,7 +417,7 @@
           "theme": "dark",
           "size": "compact",
           "width": 400,
-          "height": 3750,
+          "height": 3790,
           "svg": "charts/projects/all-time.dark.compact.svg",
           "png": "charts/projects/all-time.dark.compact.png"
         }
@@ -431,7 +431,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -607,7 +607,7 @@
       "range": "2026",
       "status": "ready",
       "reason": null,
-      "subtitle": "85/85 days available; Asia/Shanghai",
+      "subtitle": "87/87 days available; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -651,7 +651,7 @@
       "range": "recent-hours",
       "status": "ready",
       "reason": null,
-      "subtitle": "2026-11-26 to 2026-12-02; Asia/Shanghai",
+      "subtitle": "2026-11-28 to 2026-12-04; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -695,7 +695,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -739,7 +739,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -783,7 +783,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-01; Asia/Shanghai",
+      "subtitle": "Through 2026-12-02; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
