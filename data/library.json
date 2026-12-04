@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-04T09:30:59.581Z",
+  "fetchedAt": "2026-12-04T18:46:25.438Z",
   "sourceUpdatedAt": "2026-12-03T17:56:36.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
@@ -13,7 +13,7 @@
   },
   "accountStart": "2026-09-09",
   "start": "2026-09-09",
-  "end": "2026-12-04",
+  "end": "2026-12-05",
   "allTime": {
     "categories": [
       {
@@ -6285,7 +6285,7 @@
     },
     {
       "date": "2026-11-29",
-      "fetchedAt": "2026-12-04T09:30:59.581Z",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6374,7 +6374,7 @@
     },
     {
       "date": "2026-11-30",
-      "fetchedAt": "2026-12-04T09:30:59.581Z",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6519,7 +6519,7 @@
     },
     {
       "date": "2026-12-01",
-      "fetchedAt": "2026-12-04T09:30:59.581Z",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6652,7 +6652,7 @@
     },
     {
       "date": "2026-12-02",
-      "fetchedAt": "2026-12-04T09:30:59.581Z",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6809,7 +6809,7 @@
     },
     {
       "date": "2026-12-03",
-      "fetchedAt": "2026-12-04T09:30:59.581Z",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6926,11 +6926,11 @@
     },
     {
       "date": "2026-12-04",
-      "fetchedAt": "2026-12-04T09:30:59.581Z",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 8482.45675
+          "seconds": 8553.32675
         }
       ],
       "editors": [
@@ -6941,12 +6941,16 @@
         {
           "name": "Antigravity Desktop",
           "seconds": 3946.05675
+        },
+        {
+          "name": "Codex CLI",
+          "seconds": 70.87
         }
       ],
       "languages": [
         {
           "name": "Other",
-          "seconds": 8482.45675
+          "seconds": 8553.32675
         }
       ],
       "projects": [
@@ -6961,15 +6965,23 @@
         {
           "name": "计概A",
           "seconds": 2176.512
+        },
+        {
+          "name": "new-chat",
+          "seconds": 55.569
+        },
+        {
+          "name": "new-chat-2",
+          "seconds": 15.301
         }
       ],
       "operatingSystems": [
         {
           "name": "Windows",
-          "seconds": 8482.45675
+          "seconds": 8553.32675
         }
       ],
-      "totalSeconds": 8482.45675,
+      "totalSeconds": 8553.32675,
       "ai": {
         "ai_additions": 0,
         "ai_deletions": 0,
@@ -6977,13 +6989,13 @@
         "human_deletions": 0,
         "ai_input_tokens": 400529,
         "ai_output_tokens": 47788,
-        "ai_sessions": 5,
-        "ai_prompt_events_total": 18,
-        "ai_prompt_length_avg": 69,
-        "ai_prompt_length_avg_per_session": 71,
-        "ai_prompt_length_median_per_session": 60,
-        "ai_prompt_events_avg_per_session": 4,
-        "ai_prompt_events_median_per_session": 4,
+        "ai_sessions": 7,
+        "ai_prompt_events_total": 20,
+        "ai_prompt_length_avg": 858,
+        "ai_prompt_length_avg_per_session": 2324,
+        "ai_prompt_length_median_per_session": 95,
+        "ai_prompt_events_avg_per_session": 3,
+        "ai_prompt_events_median_per_session": 2,
         "ai_model_total_cost": 1.8022619999999998,
         "models": [
           {
@@ -7001,41 +7013,47 @@
             "input_tokens": 35510,
             "output_tokens": 31445,
             "cached_input_tokens": 0
+          },
+          {
+            "name": "Codex-Vscode",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
           }
         ]
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "fetchedAt": "2026-12-04T18:46:25.438Z",
+      "categories": [],
+      "editors": [],
+      "languages": [],
+      "projects": [],
+      "operatingSystems": [],
+      "totalSeconds": 0,
+      "ai": {
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_sessions": 0,
+        "ai_prompt_events_total": 0,
+        "ai_prompt_length_avg": 0,
+        "ai_prompt_length_avg_per_session": 0,
+        "ai_prompt_length_median_per_session": 0,
+        "ai_prompt_events_avg_per_session": 0,
+        "ai_prompt_events_median_per_session": 0,
+        "ai_model_total_cost": 0,
+        "models": []
       }
     }
   ],
   "hourly": [
-    {
-      "date": "2026-11-28",
-      "hours": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        368.063,
-        1391.502,
-        2384.648,
-        3600,
-        2179.187,
-        0,
-        706.9649999999999,
-        3046.726,
-        2312.2,
-        2270.705,
-        0
-      ]
-    },
     {
       "date": "2026-11-29",
       "hours": [
@@ -7205,6 +7223,35 @@
         0,
         0,
         0,
+        70.87,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "hours": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0
@@ -7217,7 +7264,7 @@
       "targetSeconds": 10800,
       "period": "day",
       "status": "pending",
-      "actualSeconds": 8482.45675,
+      "actualSeconds": 0,
       "periodTarget": 10800
     }
   ],
