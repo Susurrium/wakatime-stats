@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-05T01:34:51.611Z",
+  "fetchedAt": "2026-12-05T10:15:41.140Z",
   "sourceUpdatedAt": "2026-12-04T18:46:26.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
@@ -6285,7 +6285,7 @@
     },
     {
       "date": "2026-11-29",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6374,7 +6374,7 @@
     },
     {
       "date": "2026-11-30",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6519,7 +6519,7 @@
     },
     {
       "date": "2026-12-01",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6652,7 +6652,7 @@
     },
     {
       "date": "2026-12-02",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6809,7 +6809,7 @@
     },
     {
       "date": "2026-12-03",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6926,7 +6926,7 @@
     },
     {
       "date": "2026-12-04",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7027,7 +7027,7 @@
     },
     {
       "date": "2026-12-05",
-      "fetchedAt": "2026-12-05T01:34:51.611Z",
+      "fetchedAt": "2026-12-05T10:15:41.140Z",
       "categories": [],
       "editors": [],
       "languages": [],
