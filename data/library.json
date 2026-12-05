@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-05T10:15:41.140Z",
+  "fetchedAt": "2026-12-05T19:07:07.110Z",
   "sourceUpdatedAt": "2026-12-04T18:46:26.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
@@ -13,7 +13,7 @@
   },
   "accountStart": "2026-09-09",
   "start": "2026-09-09",
-  "end": "2026-12-05",
+  "end": "2026-12-06",
   "allTime": {
     "categories": [
       {
@@ -6374,7 +6374,7 @@
     },
     {
       "date": "2026-11-30",
-      "fetchedAt": "2026-12-05T10:15:41.140Z",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6519,7 +6519,7 @@
     },
     {
       "date": "2026-12-01",
-      "fetchedAt": "2026-12-05T10:15:41.140Z",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6652,7 +6652,7 @@
     },
     {
       "date": "2026-12-02",
-      "fetchedAt": "2026-12-05T10:15:41.140Z",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6809,7 +6809,7 @@
     },
     {
       "date": "2026-12-03",
-      "fetchedAt": "2026-12-05T10:15:41.140Z",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6926,7 +6926,7 @@
     },
     {
       "date": "2026-12-04",
-      "fetchedAt": "2026-12-05T10:15:41.140Z",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7027,7 +7027,59 @@
     },
     {
       "date": "2026-12-05",
-      "fetchedAt": "2026-12-05T10:15:41.140Z",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
+      "categories": [
+        {
+          "name": "Coding",
+          "seconds": 1799.18
+        }
+      ],
+      "editors": [
+        {
+          "name": "VS Code",
+          "seconds": 1799.18
+        }
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "seconds": 1799.18
+        }
+      ],
+      "projects": [
+        {
+          "name": "practice",
+          "seconds": 1799.18
+        }
+      ],
+      "operatingSystems": [
+        {
+          "name": "Windows",
+          "seconds": 1799.18
+        }
+      ],
+      "totalSeconds": 1799.18,
+      "ai": {
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 23,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_sessions": 0,
+        "ai_prompt_events_total": 0,
+        "ai_prompt_length_avg": 0,
+        "ai_prompt_length_avg_per_session": 0,
+        "ai_prompt_length_median_per_session": 0,
+        "ai_prompt_events_avg_per_session": 0,
+        "ai_prompt_events_median_per_session": 0,
+        "ai_model_total_cost": 0,
+        "models": []
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "fetchedAt": "2026-12-05T19:07:07.110Z",
       "categories": [],
       "editors": [],
       "languages": [],
@@ -7054,35 +7106,6 @@
     }
   ],
   "hourly": [
-    {
-      "date": "2026-11-29",
-      "hours": [
-        21.385,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        286.084,
-        0,
-        0,
-        634.204,
-        0,
-        0,
-        0,
-        0,
-        2103.098,
-        534.679
-      ]
-    },
     {
       "date": "2026-11-30",
       "hours": [
@@ -7230,6 +7253,35 @@
     },
     {
       "date": "2026-12-05",
+      "hours": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1799.18
+      ]
+    },
+    {
+      "date": "2026-12-06",
       "hours": [
         0,
         0,
