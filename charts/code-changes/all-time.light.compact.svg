@@ -31,7 +31,7 @@
 <path d="M0 0l68.1 0l0 14l-68.1 0Z" transform="translate(200.975 61)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr49-cls-443"/>
 <path d="M-5 -5l217.4 0l0 47l-217.4 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr49-cls-440"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:16px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="8" transform="translate(27 21)" fill="#17212b">Code additions and deletions</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="31.5" transform="translate(27 21)" fill="#536170">Through 2026-12-04; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="31.5" transform="translate(27 21)" fill="#536170">Through 2026-12-05; Asia/Shanghai</text>
 <style><![CDATA[
 .zr49-cls-440:hover {
 pointer-events:none;
@@ -52,4 +52,4 @@ fill:rgba(0,0,0,0);
 ]]>
 
 </style>
-<title id="code-changes-title">Code additions and deletions</title><desc id="code-changes-description">来源报告的 AI 与人工代码新增、删除行数。 Through 2026-12-04; Asia/Shanghai </desc></svg>
+<title id="code-changes-title">Code additions and deletions</title><desc id="code-changes-description">来源报告的 AI 与人工代码新增、删除行数。 Through 2026-12-05; Asia/Shanghai </desc></svg>

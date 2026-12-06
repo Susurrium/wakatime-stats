@@ -290,12 +290,12 @@
 <path d="M264 307.7l197.7 0l0 24l-197.7 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="86" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
 <path d="M264 267.8l217.6 0l0 24l-217.6 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="87" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
 <path d="M264 227.8l219.4 0l0 24l-219.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="88" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
-<path d="M264 187.9l240.5 0l0 24l-240.5 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
+<path d="M264 187.9l250.3 0l0 24l-250.3 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
 <path d="M264 147.9l251.1 0l0 24l-251.1 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="90" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
 <path d="M264 108l399.3 0l0 24l-399.3 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr20-cls-41"/>
 <path d="M-5 -5l188.2 0l0 50l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr20-cls-40"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="9.5" transform="translate(27 21)" fill="#17212b">All projects</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#536170">Through 2026-12-04; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#536170">Through 2026-12-05; Asia/Shanghai</text>
 <style><![CDATA[
 .zr20-cls-40:hover {
 pointer-events:none;
@@ -308,4 +308,4 @@ fill:rgba(2,145,218,1);
 ]]>
 
 </style>
-<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-04; Asia/Shanghai </desc></svg>
+<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-05; Asia/Shanghai </desc></svg>
