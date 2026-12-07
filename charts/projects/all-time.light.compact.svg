@@ -203,9 +203,9 @@
 <path d="M-160 -7l160 0l0 14l-160 0Z" transform="translate(176 239.8098)" fill="none" pointer-events="visible" class="zr21-cls-42"/>
 <text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(176 239.8098)" fill="#536170">计概A</text>
 <path d="M-160 -7l160 0l0 14l-160 0Z" transform="translate(176 199.8641)" fill="none" pointer-events="visible" class="zr21-cls-42"/>
-<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(176 199.8641)" fill="#536170">practice</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(176 199.8641)" fill="#536170">信息科学中的数学</text>
 <path d="M-160 -7l160 0l0 14l-160 0Z" transform="translate(176 159.9185)" fill="none" pointer-events="visible" class="zr21-cls-42"/>
-<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(176 159.9185)" fill="#536170">信息科学中的数学</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(176 159.9185)" fill="#536170">practice</text>
 <path d="M-160 -7l160 0l0 14l-160 0Z" transform="translate(176 119.9728)" fill="none" pointer-events="visible" class="zr21-cls-42"/>
 <text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(176 119.9728)" fill="#536170">挑战杯mods</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(184 3783)" fill="#536170">0</text>
@@ -303,12 +303,12 @@
 <path d="M184 307.7l68 0l0 24l-68 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="86" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 267.8l74.9 0l0 24l-74.9 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="87" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 227.8l75.5 0l0 24l-75.5 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="88" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
-<path d="M184 187.9l86.1 0l0 24l-86.1 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
-<path d="M184 147.9l86.4 0l0 24l-86.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="90" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
+<path d="M184 187.9l86.4 0l0 24l-86.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
+<path d="M184 147.9l94.1 0l0 24l-94.1 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="90" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 108l137.4 0l0 24l-137.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M-5 -5l188.2 0l0 47l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr21-cls-42"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:16px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="8" transform="translate(27 21)" fill="#17212b">All projects</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="31.5" transform="translate(27 21)" fill="#536170">Through 2026-12-05; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="31.5" transform="translate(27 21)" fill="#536170">Through 2026-12-06; Asia/Shanghai</text>
 <style><![CDATA[
 .zr21-cls-42:hover {
 pointer-events:none;
@@ -321,4 +321,4 @@ fill:rgba(2,145,218,1);
 ]]>
 
 </style>
-<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-05; Asia/Shanghai </desc></svg>
+<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-06; Asia/Shanghai </desc></svg>

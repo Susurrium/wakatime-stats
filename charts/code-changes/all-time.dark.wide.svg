@@ -19,7 +19,7 @@
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(308.75 313)" fill="#a6b3c1">AI</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(616.25 313)" fill="#a6b3c1">Human</text>
 <path d="M196.5 305l106.9 0l0 -175.1l-106.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-429"/>
-<path d="M504 305l106.9 0l0 -1.7l-106.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr50-cls-429"/>
+<path d="M504 305l106.9 0l0 -1.8l-106.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr50-cls-429"/>
 <path d="M314.1 305l106.9 0l0 -1.9l-106.9 0Z" fill="#34d399" ecmeta_series_index="1" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr50-cls-430"/>
 <path d="M621.6 305l106.9 0l0 -1.6l-106.9 0Z" fill="#34d399" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr50-cls-430"/>
 <path d="M-5 -5l148.1 0l0 24l-148.1 0Z" transform="translate(330.965 61)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr50-cls-428"/>
@@ -31,7 +31,7 @@
 <path d="M0 0l68.1 0l0 14l-68.1 0Z" transform="translate(400.975 61)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr50-cls-431"/>
 <path d="M-5 -5l256.2 0l0 50l-256.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr50-cls-428"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="9.5" transform="translate(27 21)" fill="#edf2f7">Code additions and deletions</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-05; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-06; Asia/Shanghai</text>
 <style><![CDATA[
 .zr50-cls-428:hover {
 pointer-events:none;
@@ -52,4 +52,4 @@ fill:rgba(0,0,0,0);
 ]]>
 
 </style>
-<title id="code-changes-title">Code additions and deletions</title><desc id="code-changes-description">来源报告的 AI 与人工代码新增、删除行数。 Through 2026-12-05; Asia/Shanghai </desc></svg>
+<title id="code-changes-title">Code additions and deletions</title><desc id="code-changes-description">来源报告的 AI 与人工代码新增、删除行数。 Through 2026-12-06; Asia/Shanghai </desc></svg>
