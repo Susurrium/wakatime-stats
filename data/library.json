@@ -3,22 +3,22 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-07T09:43:20.485Z",
-  "sourceUpdatedAt": "2026-12-06T18:35:45.000Z",
+  "fetchedAt": "2026-12-07T23:38:01.958Z",
+  "sourceUpdatedAt": "2026-12-07T19:26:52.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-06T15:59:59.000Z",
+    "end": "2026-12-07T15:59:59.000Z",
     "includingToday": false
   },
   "accountStart": "2026-09-09",
   "start": "2026-09-09",
-  "end": "2026-12-07",
+  "end": "2026-12-08",
   "allTime": {
     "categories": [
       {
         "name": "AI Coding",
-        "seconds": 534069.807681
+        "seconds": 557768.133675
       },
       {
         "name": "Coding",
@@ -36,33 +36,33 @@
     "editors": [
       {
         "name": "Codex Vscode",
-        "seconds": 448414.959531
+        "seconds": 464594.431404
       },
       {
         "name": "VS Code",
-        "seconds": 85686.255
+        "seconds": 85696.255
       },
       {
         "name": "Codex CLI",
-        "seconds": 45395.115469
+        "seconds": 45462.363469
       },
       {
         "name": "Antigravity Desktop",
-        "seconds": 14462.220681
+        "seconds": 21903.826802
       }
     ],
     "languages": [
       {
         "name": "Other",
-        "seconds": 185889.492681
+        "seconds": 202962.016675
       },
       {
         "name": "Python",
-        "seconds": 108728.523
+        "seconds": 108876.208
       },
       {
         "name": "Markdown",
-        "seconds": 88250.452
+        "seconds": 88346.461
       },
       {
         "name": "C++",
@@ -71,6 +71,10 @@
       {
         "name": "TeX",
         "seconds": 49350.694
+      },
+      {
+        "name": "PowerShell",
+        "seconds": 28814.599
       },
       {
         "name": "JavaScript",
@@ -83,10 +87,6 @@
       {
         "name": "JSON",
         "seconds": 23465.942
-      },
-      {
-        "name": "PowerShell",
-        "seconds": 22602.779
       },
       {
         "name": "CSS",
@@ -110,7 +110,7 @@
       },
       {
         "name": "Go",
-        "seconds": 944.87
+        "seconds": 1053.491
       },
       {
         "name": "TSV",
@@ -137,8 +137,16 @@
         "seconds": 54.123
       },
       {
+        "name": "Bash",
+        "seconds": 39.456
+      },
+      {
         "name": "C",
         "seconds": 27.114
+      },
+      {
+        "name": "INI",
+        "seconds": 22.211
       },
       {
         "name": "Text",
@@ -152,7 +160,7 @@
       },
       {
         "name": "practice",
-        "seconds": 50452.58532
+        "seconds": 55323.515314
       },
       {
         "name": "信息科学中的数学",
@@ -172,7 +180,7 @@
       },
       {
         "name": "okf-workspace",
-        "seconds": 34031.505361
+        "seconds": 34185.168361
       },
       {
         "name": "仪器分析实验",
@@ -188,7 +196,7 @@
       },
       {
         "name": "new-chat",
-        "seconds": 20389.424
+        "seconds": 20948.839
       },
       {
         "name": "Unknown Project",
@@ -197,6 +205,10 @@
       {
         "name": "有机实验",
         "seconds": 13537.503
+      },
+      {
+        "name": "PkuHoleStudio",
+        "seconds": 13449.914
       },
       {
         "name": "马原",
@@ -212,7 +224,11 @@
       },
       {
         "name": "new-chat-2",
-        "seconds": 8462.538
+        "seconds": 8678.331
+      },
+      {
+        "name": "PkuHoleObserver",
+        "seconds": 7569.695
       },
       {
         "name": "生化实验",
@@ -273,10 +289,6 @@
       {
         "name": "医药产业导论",
         "seconds": 2724.632
-      },
-      {
-        "name": "PkuHoleStudio",
-        "seconds": 2508.191
       },
       {
         "name": "mods-demo",
@@ -341,10 +353,6 @@
       {
         "name": "永停滴定法测定磺胺嘧啶原料药的含量.tex",
         "seconds": 858.725
-      },
-      {
-        "name": "PkuHoleObserver",
-        "seconds": 844.787
       },
       {
         "name": "wa",
@@ -417,6 +425,10 @@
       {
         "name": "which-model-you-are",
         "seconds": 253.566
+      },
+      {
+        "name": "wo",
+        "seconds": 231.894
       },
       {
         "name": "2026-12-02-t3code-d-code-personal-infra-6425c40b",
@@ -518,30 +530,30 @@
     "operatingSystems": [
       {
         "name": "Windows",
-        "seconds": 593958.332681
+        "seconds": 617656.658675
       }
     ],
-    "totalSeconds": 593958.332681,
+    "totalSeconds": 617656.658675,
     "ai": {
-      "ai_additions": 102469,
-      "ai_deletions": 1140,
+      "ai_additions": 103036,
+      "ai_deletions": 1151,
       "human_additions": 1037,
       "human_deletions": 940,
-      "ai_input_tokens": 101459292,
-      "ai_output_tokens": 13975363,
-      "ai_sessions": 536,
-      "ai_prompt_events_total": 1724,
-      "ai_prompt_length_avg": 1976,
-      "ai_prompt_length_avg_per_session": 3549,
-      "ai_prompt_length_median_per_session": 2909,
+      "ai_input_tokens": 102517367,
+      "ai_output_tokens": 14099442,
+      "ai_sessions": 549,
+      "ai_prompt_events_total": 1808,
+      "ai_prompt_length_avg": 1914,
+      "ai_prompt_length_avg_per_session": 3511,
+      "ai_prompt_length_median_per_session": 2865,
       "ai_prompt_events_avg_per_session": 3,
       "ai_prompt_events_median_per_session": 2,
-      "ai_model_total_cost": 3393.018997,
+      "ai_model_total_cost": 3403.229416,
       "models": [
         {
           "name": "GPT",
-          "lines": 82489,
-          "cost": 2235.857209,
+          "lines": 83067,
+          "cost": 2245.639342,
           "input_tokens": null,
           "output_tokens": null,
           "cached_input_tokens": null
@@ -565,7 +577,7 @@
         {
           "name": "Gemini",
           "lines": 0,
-          "cost": 2.068875,
+          "cost": 2.497161,
           "input_tokens": null,
           "output_tokens": null,
           "cached_input_tokens": null
@@ -6652,7 +6664,7 @@
     },
     {
       "date": "2026-12-02",
-      "fetchedAt": "2026-12-07T09:43:20.485Z",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6809,7 +6821,7 @@
     },
     {
       "date": "2026-12-03",
-      "fetchedAt": "2026-12-07T09:43:20.485Z",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -6926,7 +6938,7 @@
     },
     {
       "date": "2026-12-04",
-      "fetchedAt": "2026-12-07T09:43:20.485Z",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7027,7 +7039,7 @@
     },
     {
       "date": "2026-12-05",
-      "fetchedAt": "2026-12-07T09:43:20.485Z",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
       "categories": [
         {
           "name": "Coding",
@@ -7079,7 +7091,7 @@
     },
     {
       "date": "2026-12-06",
-      "fetchedAt": "2026-12-07T09:43:20.485Z",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7156,25 +7168,25 @@
     },
     {
       "date": "2026-12-07",
-      "fetchedAt": "2026-12-07T09:43:20.485Z",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 12370.395
+          "seconds": 23698.325994
         }
       ],
       "editors": [
         {
           "name": "Codex Vscode",
-          "seconds": 8648.598873
+          "seconds": 16179.471873
         },
         {
           "name": "Antigravity Desktop",
-          "seconds": 3678.368127
+          "seconds": 7441.606121
         },
         {
           "name": "Codex CLI",
-          "seconds": 33.428
+          "seconds": 67.248
         },
         {
           "name": "VS Code",
@@ -7184,11 +7196,11 @@
       "languages": [
         {
           "name": "Other",
-          "seconds": 8074.987
+          "seconds": 17072.523994
         },
         {
           "name": "PowerShell",
-          "seconds": 3902.465
+          "seconds": 6211.82
         },
         {
           "name": "Python",
@@ -7203,12 +7215,12 @@
           "seconds": 96.009
         },
         {
-          "name": "INI",
-          "seconds": 22.211
+          "name": "Bash",
+          "seconds": 39.456
         },
         {
-          "name": "Bash",
-          "seconds": 18.417
+          "name": "INI",
+          "seconds": 22.211
         },
         {
           "name": "YAML",
@@ -7218,15 +7230,27 @@
       "projects": [
         {
           "name": "PkuHoleStudio",
-          "seconds": 6003.218
+          "seconds": 10941.723
         },
         {
           "name": "PkuHoleObserver",
-          "seconds": 4394.514
+          "seconds": 6724.908
         },
         {
           "name": "practice",
-          "seconds": 1819
+          "seconds": 4870.929994
+        },
+        {
+          "name": "new-chat",
+          "seconds": 559.415
+        },
+        {
+          "name": "wo",
+          "seconds": 231.894
+        },
+        {
+          "name": "new-chat-2",
+          "seconds": 215.793
         },
         {
           "name": "okf-workspace",
@@ -7236,40 +7260,40 @@
       "operatingSystems": [
         {
           "name": "Windows",
-          "seconds": 12370.395
+          "seconds": 23698.325994
         }
       ],
-      "totalSeconds": 12370.395,
+      "totalSeconds": 23698.325994,
       "ai": {
-        "ai_additions": 357,
+        "ai_additions": 567,
         "ai_deletions": 11,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_input_tokens": 641385,
-        "ai_output_tokens": 84430,
-        "ai_sessions": 6,
-        "ai_prompt_events_total": 48,
-        "ai_prompt_length_avg": 525,
-        "ai_prompt_length_avg_per_session": 966,
-        "ai_prompt_length_median_per_session": 744,
-        "ai_prompt_events_avg_per_session": 8,
-        "ai_prompt_events_median_per_session": 8,
-        "ai_model_total_cost": 5.172159,
+        "ai_input_tokens": 1058075,
+        "ai_output_tokens": 124079,
+        "ai_sessions": 13,
+        "ai_prompt_events_total": 84,
+        "ai_prompt_length_avg": 659,
+        "ai_prompt_length_avg_per_session": 1942,
+        "ai_prompt_length_median_per_session": 544,
+        "ai_prompt_events_avg_per_session": 6,
+        "ai_prompt_events_median_per_session": 6,
+        "ai_model_total_cost": 10.210419,
         "models": [
           {
             "name": "GPT",
-            "lines": 368,
-            "cost": 5.011017,
-            "input_tokens": 614141,
-            "output_tokens": 79136,
-            "cached_input_tokens": 29913676
+            "lines": 578,
+            "cost": 9.782133,
+            "input_tokens": 961653,
+            "output_tokens": 114811,
+            "cached_input_tokens": 67323980
           },
           {
             "name": "Gemini",
             "lines": 0,
-            "cost": 0.161142,
-            "input_tokens": 27244,
-            "output_tokens": 5294,
+            "cost": 0.428286,
+            "input_tokens": 96422,
+            "output_tokens": 9268,
             "cached_input_tokens": 0
           },
           {
@@ -7290,38 +7314,134 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "fetchedAt": "2026-12-07T23:38:01.958Z",
+      "categories": [
+        {
+          "name": "AI Coding",
+          "seconds": 7603.449
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "seconds": 5528.938
+        },
+        {
+          "name": "Antigravity Desktop",
+          "seconds": 2030.691
+        },
+        {
+          "name": "Codex CLI",
+          "seconds": 43.82
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "seconds": 6958.739
+        },
+        {
+          "name": "Go",
+          "seconds": 234.354
+        },
+        {
+          "name": "Markdown",
+          "seconds": 230.624
+        },
+        {
+          "name": "Python",
+          "seconds": 83.66
+        },
+        {
+          "name": "YAML",
+          "seconds": 65.37
+        },
+        {
+          "name": "Diff",
+          "seconds": 30.702
+        },
+        {
+          "name": "Docker",
+          "seconds": 0
+        }
+      ],
+      "projects": [
+        {
+          "name": "PkuHoleStudio",
+          "seconds": 3824.643
+        },
+        {
+          "name": "github",
+          "seconds": 3061.06
+        },
+        {
+          "name": "PkuHoleObserver",
+          "seconds": 601.173
+        },
+        {
+          "name": "new-chat",
+          "seconds": 73.036
+        },
+        {
+          "name": "source",
+          "seconds": 43.537
+        }
+      ],
+      "operatingSystems": [
+        {
+          "name": "Windows",
+          "seconds": 7603.449
+        }
+      ],
+      "totalSeconds": 7603.449,
+      "ai": {
+        "ai_additions": 102,
+        "ai_deletions": 8,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 2043223,
+        "ai_output_tokens": 175201,
+        "ai_sessions": 6,
+        "ai_prompt_events_total": 34,
+        "ai_prompt_length_avg": 150,
+        "ai_prompt_length_avg_per_session": 175,
+        "ai_prompt_length_median_per_session": 45,
+        "ai_prompt_events_avg_per_session": 6,
+        "ai_prompt_events_median_per_session": 4,
+        "ai_model_total_cost": 21.724591,
+        "models": [
+          {
+            "name": "GPT",
+            "lines": 110,
+            "cost": 21.27991,
+            "input_tokens": 1944906,
+            "output_tokens": 165219,
+            "cached_input_tokens": 157379105
+          },
+          {
+            "name": "Gemini",
+            "lines": 0,
+            "cost": 0.444681,
+            "input_tokens": 98317,
+            "output_tokens": 9982,
+            "cached_input_tokens": 0
+          },
+          {
+            "name": "Codex-Vscode",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
+          }
+        ]
+      }
     }
   ],
   "hourly": [
-    {
-      "date": "2026-12-01",
-      "hours": [
-        1577.1329999999998,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1484.681,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2595.4089999999997,
-        649,
-        2299.5249999999996,
-        2131.187,
-        823.57,
-        0
-      ]
-    },
     {
       "date": "2026-12-02",
       "hours": [
@@ -7484,7 +7604,36 @@
         1732.537,
         3600,
         3600,
-        1639.639,
+        3286.698,
+        0,
+        0,
+        0,
+        0,
+        2380,
+        671.9299938964843,
+        419,
+        2610.942,
+        3599
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "hours": [
+        2577.382,
+        3600,
+        1426.067,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7502,8 +7651,8 @@
       "name": "Daily 3h",
       "targetSeconds": 10800,
       "period": "day",
-      "status": "success",
-      "actualSeconds": 12370.395,
+      "status": "pending",
+      "actualSeconds": 7603.449,
       "periodTarget": 10800
     }
   ],
