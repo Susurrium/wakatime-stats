@@ -1,29 +1,29 @@
 <svg width="800" height="360" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 360" role="img" aria-labelledby="token-trend-title token-trend-description">
 <rect width="800" height="360" x="0" y="0" fill="#111820"/>
-<path d="M155 305.5L770 305.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M155 271.5L770 271.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M155 236.5L770 236.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M155 202.5L770 202.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M155 168.5L770 168.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M155 134.5L770 134.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M155 100.5L770 100.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
+<path d="M155 305.5L770 305.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M155 271.5L770 271.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M155 236.5L770 236.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M155 202.5L770 202.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M155 168.5L770 168.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M155 134.5L770 134.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M155 100.5L770 100.5" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="-6" transform="translate(155 85)" fill="#a6b3c1">tokens</text>
-<path d="M155 305.5L770 305.5" fill="none" pointer-events="visible" stroke="#344251" stroke-linecap="round" class="zr70-cls-488"/>
-<path d="M155.5 305L155.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M197.5 305L197.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M240.5 305L240.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M282.5 305L282.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M324.5 305L324.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M367.5 305L367.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M409.5 305L409.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M452.5 305L452.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M494.5 305L494.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M536.5 305L536.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M579.5 305L579.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M621.5 305L621.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M664.5 305L664.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M706.5 305L706.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
-<path d="M749.5 305L749.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-488"/>
+<path d="M155 305.5L770 305.5" fill="none" pointer-events="visible" stroke="#344251" stroke-linecap="round" class="zr70-cls-504"/>
+<path d="M155.5 305L155.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M197.5 305L197.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M240.5 305L240.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M282.5 305L282.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M324.5 305L324.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M367.5 305L367.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M409.5 305L409.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M452.5 305L452.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M494.5 305L494.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M536.5 305L536.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M579.5 305L579.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M621.5 305L621.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M664.5 305L664.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M706.5 305L706.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
+<path d="M749.5 305L749.5 310" fill="none" pointer-events="visible" stroke="#344251" class="zr70-cls-504"/>
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 305)" fill="#a6b3c1">0</text>
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 270.8333)" fill="#a6b3c1">3,000,000</text>
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 236.6667)" fill="#a6b3c1">6,000,000</text>
@@ -47,43 +47,43 @@
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(706.3793 313)" fill="#a6b3c1">12-05</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(748.7931 313)" fill="#a6b3c1">12-07</text>
 <g clip-path="url(#zr70-c0)">
-<path d="M155 232.1L176.2 289.2L197.4 292.7L218.6 254.5L239.8 296.5L261 291L282.2 197.5L303.4 261.7L324.7 284L345.9 268.5L367.1 240.7L388.3 296.4L409.5 239.2L430.7 263.5L451.9 290.8L473.1 295.2L494.3 259.7L515.5 302.2L536.7 302.7L557.9 290.2L579.1 296.9L600.3 297.1L621.6 288.5L642.8 118L664 260.8L685.2 300.4L706.4 305L727.6 305L748.8 292.9L770 281.7" fill="none" pointer-events="visible" stroke="#38bdf8" stroke-width="2" stroke-linejoin="bevel" class="zr70-cls-490"/>
+<path d="M155 232.1L176.2 289.2L197.4 292.7L218.6 254.5L239.8 296.5L261 291L282.2 197.5L303.4 261.7L324.7 284L345.9 268.5L367.1 240.7L388.3 296.4L409.5 239.2L430.7 263.5L451.9 290.8L473.1 295.2L494.3 259.7L515.5 302.2L536.7 302.7L557.9 290.2L579.1 296.9L600.3 297.1L621.6 288.5L642.8 118L664 260.8L685.2 300.4L706.4 305L727.6 305L748.8 292.9L770 276.8" fill="none" pointer-events="visible" stroke="#38bdf8" stroke-width="2" stroke-linejoin="bevel" class="zr70-cls-506"/>
 </g>
 <g clip-path="url(#zr70-c1)">
-<path d="M155 293.8L176.2 302.6L197.4 303.1L218.6 298.7L239.8 304.5L261 304.5L282.2 284.1L303.4 301.1L324.7 303.4L345.9 302.5L367.1 298.4L388.3 304.4L409.5 291L430.7 300.4L451.9 304L473.1 304L494.3 300.3L515.5 304.8L536.7 304.9L557.9 302.7L579.1 304.7L600.3 304.6L621.6 304.2L642.8 275.4L664 302.6L685.2 304.5L706.4 305L727.6 305L748.8 303.6L770 303" fill="none" pointer-events="visible" stroke="#34d399" stroke-width="2" stroke-linejoin="bevel" class="zr70-cls-490"/>
+<path d="M155 293.8L176.2 302.6L197.4 303.1L218.6 298.7L239.8 304.5L261 304.5L282.2 284.1L303.4 301.1L324.7 303.4L345.9 302.5L367.1 298.4L388.3 304.4L409.5 291L430.7 300.4L451.9 304L473.1 304L494.3 300.3L515.5 304.8L536.7 304.9L557.9 302.7L579.1 304.7L600.3 304.6L621.6 304.2L642.8 275.4L664 302.6L685.2 304.5L706.4 305L727.6 305L748.8 303.6L770 302.7" fill="none" pointer-events="visible" stroke="#34d399" stroke-width="2" stroke-linejoin="bevel" class="zr70-cls-506"/>
 </g>
-<path d="M-5 -5l137.9 0l0 23.2l-137.9 0Z" transform="translate(336.07 61)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr70-cls-488"/>
-<path d="M0 7L25 7" transform="translate(337.07 60.6)" fill="#000" stroke="#38bdf8" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-488"/>
-<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(337.07 60.6)" fill="#fff" stroke="#38bdf8" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-488"/>
+<path d="M-5 -5l137.9 0l0 23.2l-137.9 0Z" transform="translate(336.07 61)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr70-cls-504"/>
+<path d="M0 7L25 7" transform="translate(337.07 60.6)" fill="#000" stroke="#38bdf8" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-504"/>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(337.07 60.6)" fill="#fff" stroke="#38bdf8" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-504"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" x="30" y="7" transform="translate(337.07 60.6)" fill="#edf2f7">Input</text>
-<path d="M-1 0.4l55.6 0l0 13.2l-55.6 0Z" transform="translate(337.07 60.6)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr70-cls-491"/>
-<path d="M0 7L25 7" transform="translate(400.71 60.6)" fill="#000" stroke="#34d399" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-488"/>
-<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(400.71 60.6)" fill="#fff" stroke="#34d399" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-488"/>
+<path d="M-1 0.4l55.6 0l0 13.2l-55.6 0Z" transform="translate(337.07 60.6)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr70-cls-507"/>
+<path d="M0 7L25 7" transform="translate(400.71 60.6)" fill="#000" stroke="#34d399" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-504"/>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(400.71 60.6)" fill="#fff" stroke="#34d399" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr70-cls-504"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" x="30" y="7" transform="translate(400.71 60.6)" fill="#edf2f7">Output</text>
-<path d="M-1 0.4l64.2 0l0 13.2l-64.2 0Z" transform="translate(400.71 60.6)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr70-cls-491"/>
-<path d="M-5 -5l188.2 0l0 50l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr70-cls-488"/>
+<path d="M-1 0.4l64.2 0l0 13.2l-64.2 0Z" transform="translate(400.71 60.6)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr70-cls-507"/>
+<path d="M-5 -5l188.2 0l0 50l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr70-cls-504"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="9.5" transform="translate(27 21)" fill="#edf2f7">AI tokens per day</text>
 <text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">30/30 days available; Asia/Shanghai</text>
 <defs>
 <clipPath id="zr70-c0">
-<path d="M154 99l617 0l0 207l-617 0Z" fill="#000" class="zr70-cls-489"/>
+<path d="M154 99l617 0l0 207l-617 0Z" fill="#000" class="zr70-cls-505"/>
 </clipPath>
 <clipPath id="zr70-c1">
-<path d="M154 99l617 0l0 207l-617 0Z" fill="#000" class="zr70-cls-489"/>
+<path d="M154 99l617 0l0 207l-617 0Z" fill="#000" class="zr70-cls-505"/>
 </clipPath>
 </defs>
 <style><![CDATA[
-.zr70-cls-488:hover {
+.zr70-cls-504:hover {
 pointer-events:none;
 }
-.zr70-cls-489:hover {
+.zr70-cls-505:hover {
 cursor:pointer;
 fill:rgba(0,0,0,1);
 }
-.zr70-cls-490:hover {
+.zr70-cls-506:hover {
 cursor:pointer;
 }
-.zr70-cls-491:hover {
+.zr70-cls-507:hover {
 cursor:pointer;
 fill:rgba(0,0,0,0);
 }

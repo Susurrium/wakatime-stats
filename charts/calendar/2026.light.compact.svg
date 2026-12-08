@@ -455,7 +455,7 @@
 <path d="M263.1 756l21.6 0l0 17l-21.6 0Z" fill="rgb(220,229,236)" ecmeta_series_index="3" ecmeta_data_index="65" ecmeta_ssr_type="chart" class="zr41-cls-184"/>
 <path d="M263.1 775l21.6 0l0 17l-21.6 0Z" fill="rgb(191,216,231)" ecmeta_series_index="3" ecmeta_data_index="66" ecmeta_ssr_type="chart" class="zr41-cls-185"/>
 <path d="M286.7 661l21.6 0l0 17l-21.6 0Z" fill="rgb(113,182,218)" ecmeta_series_index="3" ecmeta_data_index="67" ecmeta_ssr_type="chart" class="zr41-cls-174"/>
-<path d="M286.7 680l21.6 0l0 17l-21.6 0Z" fill="rgb(192,217,231)" ecmeta_series_index="3" ecmeta_data_index="68" ecmeta_ssr_type="chart" class="zr41-cls-186"/>
+<path d="M286.7 680l21.6 0l0 17l-21.6 0Z" fill="rgb(168,206,227)" ecmeta_series_index="3" ecmeta_data_index="68" ecmeta_ssr_type="chart" class="zr41-cls-186"/>
 <polyline points="73.6 120 73.6 139 73.6 139 73.6 158 73.6 158 73.6 177 50 177 50 196 50 196 50 215 50 215 50 234 50 234 50 253" fill="none" pointer-events="visible" stroke="#54555a" class="zr41-cls-187"/>
 <polyline points="167.9 120 167.9 139 167.9 139 167.9 158 167.9 158 167.9 177 167.9 177 167.9 196 167.9 196 167.9 215 167.9 215 167.9 234 144.3 234 144.3 253" fill="none" pointer-events="visible" stroke="#54555a" class="zr41-cls-187"/>
 <polyline points="262.1 120 262.1 139 262.1 139 262.1 158 262.1 158 262.1 177 262.1 177 262.1 196 262.1 196 262.1 215 262.1 215 262.1 234 238.6 234 238.6 253" fill="none" pointer-events="visible" stroke="#54555a" class="zr41-cls-187"/>
@@ -910,7 +910,7 @@ fill:rgba(210,237,254,1);
 }
 .zr41-cls-186:hover {
 cursor:pointer;
-fill:rgba(211,238,254,1);
+fill:rgba(184,226,249,1);
 }
 .zr41-cls-187:hover {
 cursor:pointer;
