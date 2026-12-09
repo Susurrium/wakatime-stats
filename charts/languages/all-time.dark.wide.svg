@@ -1,11 +1,12 @@
 <svg width="800" height="360" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 360" role="img" aria-labelledby="languages-title languages-description">
 <rect width="800" height="360" x="0" y="0" fill="#111820"/>
 <path d="M155.5 100L155.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M254.5 100L254.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M354.5 100L354.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M453.5 100L453.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M553.5 100L553.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M652.5 100L652.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
+<path d="M240.5 100L240.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
+<path d="M325.5 100L325.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
+<path d="M411.5 100L411.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
+<path d="M496.5 100L496.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
+<path d="M581.5 100L581.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
+<path d="M666.5 100L666.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M752.5 100L752.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M155.5 305L155.5 100" fill="none" pointer-events="visible" stroke="#344251" stroke-linecap="round" class="zr10-cls-20"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(766.88 305)" fill="#a6b3c1">hours</text>
@@ -20,25 +21,26 @@
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 130.75)" fill="#a6b3c1">Python</text>
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 110.25)" fill="#a6b3c1">Other</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(155 313)" fill="#a6b3c1">0</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(254.48 313)" fill="#a6b3c1">10</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(353.96 313)" fill="#a6b3c1">20</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(453.44 313)" fill="#a6b3c1">30</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(552.92 313)" fill="#a6b3c1">40</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(652.4 313)" fill="#a6b3c1">50</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(751.88 313)" fill="#a6b3c1">60</text>
-<path d="M155 287.7l12.5 0l0 14.1l-12.5 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 267.2l64.8 0l0 14.1l-64.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 246.7l64.9 0l0 14.1l-64.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 226.2l72.3 0l0 14.1l-72.3 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="3" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 205.7l80.6 0l0 14.1l-80.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="4" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 185.2l136.4 0l0 14.1l-136.4 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="5" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 164.7l138 0l0 14.1l-138 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="6" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 144.2l244.8 0l0 14.1l-244.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="7" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 123.7l302 0l0 14.1l-302 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="8" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 103.2l593.7 0l0 14.1l-593.7 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="9" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(240.2686 313)" fill="#a6b3c1">10</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(325.5371 313)" fill="#a6b3c1">20</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(410.8057 313)" fill="#a6b3c1">30</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(496.0743 313)" fill="#a6b3c1">40</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(581.3429 313)" fill="#a6b3c1">50</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(666.6114 313)" fill="#a6b3c1">60</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(751.88 313)" fill="#a6b3c1">70</text>
+<path d="M155 287.7l10.7 0l0 14.1l-10.7 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 267.2l55.6 0l0 14.1l-55.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 246.7l55.6 0l0 14.1l-55.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 226.2l61.9 0l0 14.1l-61.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="3" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 205.7l69.1 0l0 14.1l-69.1 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="4" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 185.2l116.9 0l0 14.1l-116.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="5" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 164.7l118.3 0l0 14.1l-118.3 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="6" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 144.2l209.8 0l0 14.1l-209.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="7" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 123.7l258.8 0l0 14.1l-258.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="8" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 103.2l523.7 0l0 14.1l-523.7 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="9" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
 <path d="M-5 -5l188.2 0l0 50l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr10-cls-20"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" y="9.5" transform="translate(27 21)" fill="#edf2f7">Languages</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-08; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-09; Asia/Shanghai</text>
 <style><![CDATA[
 .zr10-cls-20:hover {
 pointer-events:none;
@@ -51,4 +53,4 @@ fill:rgba(61,207,255,1);
 ]]>
 
 </style>
-<title id="languages-title">Languages</title><desc id="languages-description">按累计活动小时排列，显示前十项。 Through 2026-12-08; Asia/Shanghai </desc></svg>
+<title id="languages-title">Languages</title><desc id="languages-description">按累计活动小时排列，显示前十项。 Through 2026-12-09; Asia/Shanghai </desc></svg>
