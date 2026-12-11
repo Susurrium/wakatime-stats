@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:22:44.109Z",
-  "sourceUpdatedAt": "2026-12-10T19:29:50.000Z",
+  "generatedAt": "2026-12-11T22:56:02.128Z",
+  "sourceUpdatedAt": "2026-12-11T19:22:52.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-10T15:59:59.000Z",
+    "end": "2026-12-11T15:59:59.000Z",
     "includingToday": false
   },
   "sources": {
@@ -95,7 +95,7 @@
         {
           "theme": "neutral",
           "size": "badge",
-          "width": 188,
+          "width": 180,
           "height": 20,
           "svg": "badges/editors/Q29kZXggVnNjb2Rl/all-time.svg",
           "png": "badges/editors/Q29kZXggVnNjb2Rl/all-time.png"
@@ -114,7 +114,7 @@
         {
           "theme": "neutral",
           "size": "badge",
-          "width": 150,
+          "width": 144,
           "height": 20,
           "svg": "badges/editors/VlMgQ29kZQ/all-time.svg",
           "png": "badges/editors/VlMgQ29kZQ/all-time.png"
@@ -167,7 +167,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -255,7 +255,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -299,7 +299,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -343,7 +343,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -387,7 +387,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -431,7 +431,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -607,7 +607,7 @@
       "range": "2026",
       "status": "ready",
       "reason": null,
-      "subtitle": "94/94 days available; Asia/Shanghai",
+      "subtitle": "95/95 days available; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -651,7 +651,7 @@
       "range": "recent-hours",
       "status": "ready",
       "reason": null,
-      "subtitle": "2026-12-05 to 2026-12-11; Asia/Shanghai",
+      "subtitle": "2026-12-06 to 2026-12-12; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -695,7 +695,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -739,7 +739,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -783,7 +783,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-10; Asia/Shanghai",
+      "subtitle": "Through 2026-12-11; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",

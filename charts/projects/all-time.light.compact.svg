@@ -312,15 +312,15 @@
 <path d="M184 827.1l15.2 0l0 24l-15.2 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="80" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 787.1l17.8 0l0 24l-17.8 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="81" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 747.2l18.4 0l0 24l-18.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="82" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
-<path d="M184 707.2l18.9 0l0 24l-18.9 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="83" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
+<path d="M184 707.2l21.4 0l0 24l-21.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="83" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 667.3l22.1 0l0 24l-22.1 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="84" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
-<path d="M184 627.3l25.3 0l0 24l-25.3 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="85" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
-<path d="M184 587.4l27.9 0l0 24l-27.9 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="86" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
+<path d="M184 627.3l26.8 0l0 24l-26.8 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="85" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
+<path d="M184 587.4l30.2 0l0 24l-30.2 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="86" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 547.4l32.2 0l0 24l-32.2 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="87" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 507.5l41 0l0 24l-41 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="88" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 467.5l43.4 0l0 24l-43.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 427.6l44.3 0l0 24l-44.3 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="90" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
-<path d="M184 387.6l58.8 0l0 24l-58.8 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
+<path d="M184 387.6l59.3 0l0 24l-59.3 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 347.7l68 0l0 24l-68 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="92" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 307.7l71.4 0l0 24l-71.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="93" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M184 267.8l75.5 0l0 24l-75.5 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="94" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
@@ -330,7 +330,7 @@
 <path d="M184 108l137.4 0l0 24l-137.4 0Z" fill="#0284c7" ecmeta_series_index="0" ecmeta_data_index="98" ecmeta_ssr_type="chart" class="zr21-cls-43"/>
 <path d="M-5 -5l188.2 0l0 47l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr21-cls-42"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:16px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="8" transform="translate(27 21)" fill="#17212b">All projects</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="31.5" transform="translate(27 21)" fill="#536170">Through 2026-12-10; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="31.5" transform="translate(27 21)" fill="#536170">Through 2026-12-11; Asia/Shanghai</text>
 <style><![CDATA[
 .zr21-cls-42:hover {
 pointer-events:none;
@@ -343,4 +343,4 @@ fill:rgba(2,145,218,1);
 ]]>
 
 </style>
-<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-10; Asia/Shanghai </desc></svg>
+<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-11; Asia/Shanghai </desc></svg>
