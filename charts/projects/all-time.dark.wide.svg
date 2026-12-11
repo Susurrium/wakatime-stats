@@ -188,9 +188,9 @@
 <path d="M-240 -7l240 0l0 14l-240 0Z" transform="translate(256 559.4192)" fill="none" pointer-events="visible" class="zr22-cls-44"/>
 <text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(256 559.4192)" fill="#a6b3c1">PkuHoleStudio</text>
 <path d="M-240 -7l240 0l0 14l-240 0Z" transform="translate(256 519.4697)" fill="none" pointer-events="visible" class="zr22-cls-44"/>
-<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(256 519.4697)" fill="#a6b3c1">new-chat</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(256 519.4697)" fill="#a6b3c1">pagewise</text>
 <path d="M-240 -7l240 0l0 14l-240 0Z" transform="translate(256 479.5202)" fill="none" pointer-events="visible" class="zr22-cls-44"/>
-<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(256 479.5202)" fill="#a6b3c1">pagewise</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(256 479.5202)" fill="#a6b3c1">new-chat</text>
 <path d="M-240 -7l240 0l0 14l-240 0Z" transform="translate(256 439.5707)" fill="none" pointer-events="visible" class="zr22-cls-44"/>
 <text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(256 439.5707)" fill="#a6b3c1">生化（一）</text>
 <path d="M-240 -7l240 0l0 14l-240 0Z" transform="translate(256 399.6212)" fill="none" pointer-events="visible" class="zr22-cls-44"/>
@@ -303,20 +303,20 @@
 <path d="M264 627.3l73.4 0l0 24l-73.4 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="85" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 587.4l81.1 0l0 24l-81.1 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="86" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 547.4l93.6 0l0 24l-93.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="87" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
-<path d="M264 507.5l115.6 0l0 24l-115.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="88" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
-<path d="M264 467.5l119 0l0 24l-119 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
+<path d="M264 507.5l119 0l0 24l-119 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="88" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
+<path d="M264 467.5l126.2 0l0 24l-126.2 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="89" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 427.6l128.8 0l0 24l-128.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="90" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
-<path d="M264 387.6l168.8 0l0 24l-168.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
+<path d="M264 387.6l170.8 0l0 24l-170.8 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="91" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 347.7l197.7 0l0 24l-197.7 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="92" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 307.7l207.6 0l0 24l-207.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="93" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 267.8l219.4 0l0 24l-219.4 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="94" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
-<path d="M264 227.8l227.7 0l0 24l-227.7 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="95" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
+<path d="M264 227.8l233 0l0 24l-233 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="95" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 187.9l251.1 0l0 24l-251.1 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="96" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 147.9l299.9 0l0 24l-299.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="97" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M264 108l399.3 0l0 24l-399.3 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="98" ecmeta_ssr_type="chart" class="zr22-cls-45"/>
 <path d="M-5 -5l188.2 0l0 50l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr22-cls-44"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="9.5" transform="translate(27 21)" fill="#edf2f7">All projects</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-09; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-10; Asia/Shanghai</text>
 <style><![CDATA[
 .zr22-cls-44:hover {
 pointer-events:none;
@@ -329,4 +329,4 @@ fill:rgba(61,207,255,1);
 ]]>
 
 </style>
-<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-09; Asia/Shanghai </desc></svg>
+<title id="projects-title">All projects</title><desc id="projects-description">按累计活动小时排列，展示 WakaTime 返回的全部项目。 Through 2026-12-10; Asia/Shanghai </desc></svg>
