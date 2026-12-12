@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-11T22:56:02.128Z",
+  "fetchedAt": "2026-12-12T12:11:57.903Z",
   "sourceUpdatedAt": "2026-12-11T19:22:52.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
@@ -7119,7 +7119,7 @@
     },
     {
       "date": "2026-12-06",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7196,7 +7196,7 @@
     },
     {
       "date": "2026-12-07",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7345,7 +7345,7 @@
     },
     {
       "date": "2026-12-08",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7494,7 +7494,7 @@
     },
     {
       "date": "2026-12-09",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7611,7 +7611,7 @@
     },
     {
       "date": "2026-12-10",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7716,7 +7716,7 @@
     },
     {
       "date": "2026-12-11",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7829,29 +7829,127 @@
     },
     {
       "date": "2026-12-12",
-      "fetchedAt": "2026-12-11T22:56:02.128Z",
-      "categories": [],
-      "editors": [],
-      "languages": [],
-      "projects": [],
-      "operatingSystems": [],
-      "totalSeconds": 0,
+      "fetchedAt": "2026-12-12T12:11:57.903Z",
+      "categories": [
+        {
+          "name": "AI Coding",
+          "seconds": 6739.671498
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "seconds": 5268.546
+        },
+        {
+          "name": "Antigravity Desktop",
+          "seconds": 1267.279498
+        },
+        {
+          "name": "Codex CLI",
+          "seconds": 203.846
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "seconds": 5598.834498
+        },
+        {
+          "name": "PowerShell",
+          "seconds": 1140.837
+        }
+      ],
+      "projects": [
+        {
+          "name": "cor",
+          "seconds": 1564.347498
+        },
+        {
+          "name": "2-3",
+          "seconds": 1476.218
+        },
+        {
+          "name": "new-chat",
+          "seconds": 1144.165
+        },
+        {
+          "name": "new-chat-3",
+          "seconds": 1140.837
+        },
+        {
+          "name": "PkuHoleStudio",
+          "seconds": 913.187
+        },
+        {
+          "name": "new-chat-4",
+          "seconds": 470.042
+        },
+        {
+          "name": "new-chat-2",
+          "seconds": 30.875
+        },
+        {
+          "name": "e",
+          "seconds": 0
+        }
+      ],
+      "operatingSystems": [
+        {
+          "name": "Windows",
+          "seconds": 6739.671498
+        }
+      ],
+      "totalSeconds": 6739.671498,
       "ai": {
-        "ai_additions": 0,
+        "ai_additions": 88,
         "ai_deletions": 0,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_sessions": 0,
-        "ai_prompt_events_total": 0,
-        "ai_prompt_length_avg": 0,
-        "ai_prompt_length_avg_per_session": 0,
-        "ai_prompt_length_median_per_session": 0,
-        "ai_prompt_events_avg_per_session": 0,
-        "ai_prompt_events_median_per_session": 0,
-        "ai_model_total_cost": 0,
-        "models": []
+        "ai_input_tokens": 192687,
+        "ai_output_tokens": 23992,
+        "ai_sessions": 11,
+        "ai_prompt_events_total": 21,
+        "ai_prompt_length_avg": 2384,
+        "ai_prompt_length_avg_per_session": 3182,
+        "ai_prompt_length_median_per_session": 1998,
+        "ai_prompt_events_avg_per_session": 2,
+        "ai_prompt_events_median_per_session": 2,
+        "ai_model_total_cost": 0.871362,
+        "models": [
+          {
+            "name": "GPT",
+            "lines": 88,
+            "cost": 0.708279,
+            "input_tokens": 159786,
+            "output_tokens": 19700,
+            "cached_input_tokens": 1917056
+          },
+          {
+            "name": "Gemini",
+            "lines": 0,
+            "cost": 0.163083,
+            "input_tokens": 32901,
+            "output_tokens": 4292,
+            "cached_input_tokens": 0
+          },
+          {
+            "name": "Antigravity-Desktop",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          {
+            "name": "Codex-Vscode",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
+          }
+        ]
       }
     }
   ],
@@ -8043,15 +8141,15 @@
         0,
         0,
         0,
+        1336.352,
+        1755.262,
+        30.875,
+        480.212498046875,
+        1526.091,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1610.879,
         0,
         0,
         0,
@@ -8066,7 +8164,7 @@
       "targetSeconds": 10800,
       "period": "day",
       "status": "pending",
-      "actualSeconds": 0,
+      "actualSeconds": 6739.671498,
       "periodTarget": 10800
     }
   ],
