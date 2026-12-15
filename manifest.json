@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:25:57.048Z",
-  "sourceUpdatedAt": "2026-12-13T19:33:56.000Z",
+  "generatedAt": "2026-12-15T07:22:50.031Z",
+  "sourceUpdatedAt": "2026-12-14T19:26:43.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-13T15:59:59.000Z",
+    "end": "2026-12-14T15:59:59.000Z",
     "includingToday": false
   },
   "sources": {
@@ -122,25 +122,6 @@
       ]
     },
     {
-      "id": "badge-editors/Q29kZXggQ0xJ",
-      "title": "Codex CLI",
-      "description": "编辑器来源 Codex CLI 的累计时长。",
-      "group": "badges",
-      "range": "all-time",
-      "status": "ready",
-      "reason": null,
-      "variants": [
-        {
-          "theme": "neutral",
-          "size": "badge",
-          "width": 160,
-          "height": 20,
-          "svg": "badges/editors/Q29kZXggQ0xJ/all-time.svg",
-          "png": "badges/editors/Q29kZXggQ0xJ/all-time.png"
-        }
-      ]
-    },
-    {
       "id": "badge-editors/QW50aWdyYXZpdHkgRGVza3RvcA",
       "title": "Antigravity Desktop",
       "description": "编辑器来源 Antigravity Desktop 的累计时长。",
@@ -160,6 +141,25 @@
       ]
     },
     {
+      "id": "badge-editors/Q29kZXggQ0xJ",
+      "title": "Codex CLI",
+      "description": "编辑器来源 Codex CLI 的累计时长。",
+      "group": "badges",
+      "range": "all-time",
+      "status": "ready",
+      "reason": null,
+      "variants": [
+        {
+          "theme": "neutral",
+          "size": "badge",
+          "width": 154,
+          "height": 20,
+          "svg": "badges/editors/Q29kZXggQ0xJ/all-time.svg",
+          "png": "badges/editors/Q29kZXggQ0xJ/all-time.png"
+        }
+      ]
+    },
+    {
       "id": "overview",
       "title": "Activity overview",
       "description": "累计全部活动、Coding 与 AI Coding 分类时长。",
@@ -167,7 +167,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -255,7 +255,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -299,7 +299,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -343,7 +343,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -387,13 +387,13 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
           "size": "wide",
           "width": 800,
-          "height": 4310,
+          "height": 4390,
           "svg": "charts/projects/all-time.light.wide.svg",
           "png": "charts/projects/all-time.light.wide.png"
         },
@@ -401,7 +401,7 @@
           "theme": "light",
           "size": "compact",
           "width": 400,
-          "height": 4310,
+          "height": 4390,
           "svg": "charts/projects/all-time.light.compact.svg",
           "png": "charts/projects/all-time.light.compact.png"
         },
@@ -409,7 +409,7 @@
           "theme": "dark",
           "size": "wide",
           "width": 800,
-          "height": 4310,
+          "height": 4390,
           "svg": "charts/projects/all-time.dark.wide.svg",
           "png": "charts/projects/all-time.dark.wide.png"
         },
@@ -417,7 +417,7 @@
           "theme": "dark",
           "size": "compact",
           "width": 400,
-          "height": 4310,
+          "height": 4390,
           "svg": "charts/projects/all-time.dark.compact.svg",
           "png": "charts/projects/all-time.dark.compact.png"
         }
@@ -431,7 +431,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -607,7 +607,7 @@
       "range": "2026",
       "status": "ready",
       "reason": null,
-      "subtitle": "97/97 days available; Asia/Shanghai",
+      "subtitle": "98/98 days available; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -651,7 +651,7 @@
       "range": "recent-hours",
       "status": "ready",
       "reason": null,
-      "subtitle": "2026-12-08 to 2026-12-14; Asia/Shanghai",
+      "subtitle": "2026-12-09 to 2026-12-15; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -695,7 +695,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -739,7 +739,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -783,7 +783,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-13; Asia/Shanghai",
+      "subtitle": "Through 2026-12-14; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",

@@ -52,16 +52,6 @@ Total Activity 累计时长，包含所有活动分类与 Other 语言。
 
 [SVG](badges/editors/VlMgQ29kZQ/all-time.svg) · [PNG](badges/editors/VlMgQ29kZQ/all-time.png)
 
-## Codex CLI
-
-编辑器来源 Codex CLI 的累计时长。
-
-状态 ready，范围 all-time。
-
-![Codex CLI](badges/editors/Q29kZXggQ0xJ/all-time.svg)
-
-[SVG](badges/editors/Q29kZXggQ0xJ/all-time.svg) · [PNG](badges/editors/Q29kZXggQ0xJ/all-time.png)
-
 ## Antigravity Desktop
 
 编辑器来源 Antigravity Desktop 的累计时长。
@@ -71,6 +61,16 @@ Total Activity 累计时长，包含所有活动分类与 Other 语言。
 ![Antigravity Desktop](badges/editors/QW50aWdyYXZpdHkgRGVza3RvcA/all-time.svg)
 
 [SVG](badges/editors/QW50aWdyYXZpdHkgRGVza3RvcA/all-time.svg) · [PNG](badges/editors/QW50aWdyYXZpdHkgRGVza3RvcA/all-time.png)
+
+## Codex CLI
+
+编辑器来源 Codex CLI 的累计时长。
+
+状态 ready，范围 all-time。
+
+![Codex CLI](badges/editors/Q29kZXggQ0xJ/all-time.svg)
+
+[SVG](badges/editors/Q29kZXggQ0xJ/all-time.svg) · [PNG](badges/editors/Q29kZXggQ0xJ/all-time.png)
 
 ## Activity overview
 
