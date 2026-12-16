@@ -1,13 +1,9 @@
 <svg width="800" height="360" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 360" role="img" aria-labelledby="languages-title languages-description">
 <rect width="800" height="360" x="0" y="0" fill="#111820"/>
 <path d="M155.5 100L155.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M229.5 100L229.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M304.5 100L304.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M379.5 100L379.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M453.5 100L453.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M528.5 100L528.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M602.5 100L602.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
-<path d="M677.5 100L677.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M752.5 100L752.5 305" fill="none" pointer-events="visible" stroke="#344251" class="zr10-cls-20"/>
 <path d="M155.5 305L155.5 100" fill="none" pointer-events="visible" stroke="#344251" stroke-linecap="round" class="zr10-cls-20"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(766.88 305)" fill="#a6b3c1">hours</text>
@@ -22,13 +18,9 @@
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 130.75)" fill="#a6b3c1">Python</text>
 <text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" transform="translate(147 110.25)" fill="#a6b3c1">Other</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(155 313)" fill="#a6b3c1">0</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(229.61 313)" fill="#a6b3c1">10</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(304.22 313)" fill="#a6b3c1">20</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(378.83 313)" fill="#a6b3c1">30</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(453.44 313)" fill="#a6b3c1">40</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(528.05 313)" fill="#a6b3c1">50</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(602.66 313)" fill="#a6b3c1">60</text>
-<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(677.27 313)" fill="#a6b3c1">70</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(751.88 313)" fill="#a6b3c1">80</text>
 <path d="M155 287.7l9.4 0l0 14.1l-9.4 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
 <path d="M155 267.2l48.6 0l0 14.1l-48.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
@@ -39,10 +31,10 @@
 <path d="M155 164.7l104.9 0l0 14.1l-104.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="6" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
 <path d="M155 144.2l185 0l0 14.1l-185 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="7" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
 <path d="M155 123.7l235.9 0l0 14.1l-235.9 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="8" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
-<path d="M155 103.2l529 0l0 14.1l-529 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="9" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
+<path d="M155 103.2l587.5 0l0 14.1l-587.5 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="9" ecmeta_ssr_type="chart" class="zr10-cls-21"/>
 <path d="M-5 -5l188.2 0l0 50l-188.2 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr10-cls-20"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" y="9.5" transform="translate(27 21)" fill="#edf2f7">Languages</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-14; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#a6b3c1">Through 2026-12-15; Asia/Shanghai</text>
 <style><![CDATA[
 .zr10-cls-20:hover {
 pointer-events:none;
@@ -55,4 +47,4 @@ fill:rgba(61,207,255,1);
 ]]>
 
 </style>
-<title id="languages-title">Languages</title><desc id="languages-description">按累计活动小时排列，显示前十项。 Through 2026-12-14; Asia/Shanghai </desc></svg>
+<title id="languages-title">Languages</title><desc id="languages-description">按累计活动小时排列，显示前十项。 Through 2026-12-15; Asia/Shanghai </desc></svg>
