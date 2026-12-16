@@ -3,22 +3,22 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-16T15:07:07.164Z",
-  "sourceUpdatedAt": "2026-12-15T19:50:42.000Z",
+  "fetchedAt": "2026-12-16T22:54:35.057Z",
+  "sourceUpdatedAt": "2026-12-16T19:26:41.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-15T15:59:59.000Z",
+    "end": "2026-12-16T15:59:59.000Z",
     "includingToday": false
   },
   "accountStart": "2026-09-09",
   "start": "2026-09-09",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "allTime": {
     "categories": [
       {
         "name": "AI Coding",
-        "seconds": 646858.825451
+        "seconds": 655947.602451
       },
       {
         "name": "Coding",
@@ -36,7 +36,7 @@
     "editors": [
       {
         "name": "Codex Vscode",
-        "seconds": 497095.073415
+        "seconds": 500556.369415
       },
       {
         "name": "VS Code",
@@ -44,21 +44,21 @@
       },
       {
         "name": "Antigravity Desktop",
-        "seconds": 76785.339556
+        "seconds": 77590.339556
       },
       {
         "name": "Codex CLI",
-        "seconds": 47170.90048
+        "seconds": 51993.38148
       }
     ],
     "languages": [
       {
         "name": "Other",
-        "seconds": 283458.917451
+        "seconds": 287731.246451
       },
       {
         "name": "Python",
-        "seconds": 113847.111
+        "seconds": 114942.05
       },
       {
         "name": "Markdown",
@@ -74,7 +74,7 @@
       },
       {
         "name": "PowerShell",
-        "seconds": 30359.624
+        "seconds": 34081.133
       },
       {
         "name": "JavaScript",
@@ -175,12 +175,12 @@
         "seconds": 46323.811
       },
       {
-        "name": "有机",
-        "seconds": 42983.43846
+        "name": "生化（一）",
+        "seconds": 45242.165
       },
       {
-        "name": "生化（一）",
-        "seconds": 42462.311
+        "name": "有机",
+        "seconds": 42983.43846
       },
       {
         "name": "okf-workspace",
@@ -196,7 +196,7 @@
       },
       {
         "name": "new-chat",
-        "seconds": 26977.288535
+        "seconds": 26983.321535
       },
       {
         "name": "pagewise",
@@ -231,12 +231,12 @@
         "seconds": 10531.799034
       },
       {
-        "name": "解剖",
-        "seconds": 9857.98
+        "name": "new-chat-2",
+        "seconds": 9994.051742
       },
       {
-        "name": "new-chat-2",
-        "seconds": 9717.577742
+        "name": "解剖",
+        "seconds": 9857.98
       },
       {
         "name": "PkuHoleObserver",
@@ -263,16 +263,16 @@
         "seconds": 5082.066
       },
       {
+        "name": "new-chat-3",
+        "seconds": 4772.098
+      },
+      {
         "name": "R语言",
         "seconds": 4242.352
       },
       {
         "name": "word论文排版",
         "seconds": 4133.046
-      },
-      {
-        "name": "new-chat-3",
-        "seconds": 4010.524
       },
       {
         "name": "github",
@@ -285,6 +285,10 @@
       {
         "name": "course",
         "seconds": 3569.886
+      },
+      {
+        "name": "6-doc-word-pdf-2",
+        "seconds": 3351.596
       },
       {
         "name": "高数B(一)",
@@ -303,16 +307,16 @@
         "seconds": 2724.632
       },
       {
+        "name": "new-chat-4",
+        "seconds": 2694.029
+      },
+      {
         "name": "antigravity-x20",
         "seconds": 2571.576
       },
       {
         "name": "mods-demo",
         "seconds": 2456.177
-      },
-      {
-        "name": "new-chat-4",
-        "seconds": 2439.425
       },
       {
         "name": "e",
@@ -403,12 +407,20 @@
         "seconds": 682.232
       },
       {
+        "name": "6-doc-word-wps-pdf-2",
+        "seconds": 674.019
+      },
+      {
         "name": "nahimic-dll-vs-code-x20",
         "seconds": 670.245
       },
       {
         "name": "acs-nano-x20",
         "seconds": 571.475
+      },
+      {
+        "name": "6-doc-word-pdf-3",
+        "seconds": 561.728
       },
       {
         "name": "new-chat-6",
@@ -475,8 +487,16 @@
         "seconds": 231.894
       },
       {
+        "name": "6-doc-word-pdf-4",
+        "seconds": 229.105
+      },
+      {
         "name": "2026-12-02-t3code-d-code-personal-infra-6425c40b",
         "seconds": 198.591
+      },
+      {
+        "name": "6-doc-word-pdf",
+        "seconds": 193.79
       },
       {
         "name": "zhen",
@@ -586,38 +606,38 @@
     "operatingSystems": [
       {
         "name": "Windows",
-        "seconds": 707998.292451
+        "seconds": 717087.069451
       }
     ],
-    "totalSeconds": 707998.292451,
+    "totalSeconds": 717087.069451,
     "ai": {
-      "ai_additions": 104249,
-      "ai_deletions": 1159,
+      "ai_additions": 110880,
+      "ai_deletions": 1230,
       "human_additions": 1043,
       "human_deletions": 987,
-      "ai_input_tokens": 108440791,
-      "ai_output_tokens": 14656520,
-      "ai_sessions": 654,
-      "ai_prompt_events_total": 2044,
-      "ai_prompt_length_avg": 1842,
-      "ai_prompt_length_avg_per_session": 3329,
+      "ai_input_tokens": 109363388,
+      "ai_output_tokens": 15147010,
+      "ai_sessions": 665,
+      "ai_prompt_events_total": 2056,
+      "ai_prompt_length_avg": 1866,
+      "ai_prompt_length_avg_per_session": 3393,
       "ai_prompt_length_median_per_session": 2342,
       "ai_prompt_events_avg_per_session": 3,
       "ai_prompt_events_median_per_session": 2,
-      "ai_model_total_cost": 3469.534324,
+      "ai_model_total_cost": 3686.976312,
       "models": [
         {
           "name": "GPT",
           "lines": 84288,
-          "cost": 2307.038134,
+          "cost": 2309.47521,
           "input_tokens": null,
           "output_tokens": null,
           "cached_input_tokens": null
         },
         {
           "name": "Codex-Vscode",
-          "lines": 20822,
-          "cost": 1145.960145,
+          "lines": 27524,
+          "cost": 1360.965057,
           "input_tokens": null,
           "output_tokens": null,
           "cached_input_tokens": null
@@ -7744,7 +7764,7 @@
     },
     {
       "date": "2026-12-11",
-      "fetchedAt": "2026-12-16T15:07:07.164Z",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7857,7 +7877,7 @@
     },
     {
       "date": "2026-12-12",
-      "fetchedAt": "2026-12-16T15:07:07.164Z",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -7990,7 +8010,7 @@
     },
     {
       "date": "2026-12-13",
-      "fetchedAt": "2026-12-16T15:07:07.164Z",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8103,7 +8123,7 @@
     },
     {
       "date": "2026-12-14",
-      "fetchedAt": "2026-12-16T15:07:07.164Z",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8228,7 +8248,7 @@
     },
     {
       "date": "2026-12-15",
-      "fetchedAt": "2026-12-16T15:07:07.164Z",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8325,7 +8345,7 @@
     },
     {
       "date": "2026-12-16",
-      "fetchedAt": "2026-12-16T15:07:07.164Z",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8451,38 +8471,82 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-17",
+      "fetchedAt": "2026-12-16T22:54:35.057Z",
+      "categories": [
+        {
+          "name": "AI Coding",
+          "seconds": 0
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex CLI",
+          "seconds": 0
+        },
+        {
+          "name": "Codex Vscode",
+          "seconds": 0
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "seconds": 0
+        }
+      ],
+      "projects": [
+        {
+          "name": "new-chat",
+          "seconds": 0
+        }
+      ],
+      "operatingSystems": [
+        {
+          "name": "Windows",
+          "seconds": 0
+        }
+      ],
+      "totalSeconds": 0,
+      "ai": {
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_sessions": 2,
+        "ai_prompt_events_total": 2,
+        "ai_prompt_length_avg": 3991,
+        "ai_prompt_length_avg_per_session": 3991,
+        "ai_prompt_length_median_per_session": 3991,
+        "ai_prompt_events_avg_per_session": 1,
+        "ai_prompt_events_median_per_session": 1,
+        "ai_model_total_cost": 0,
+        "models": [
+          {
+            "name": "Warp",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          {
+            "name": "GPT",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
+          }
+        ]
+      }
     }
   ],
   "hourly": [
-    {
-      "date": "2026-12-10",
-      "hours": [
-        1924,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1379.9799951171874,
-        1034.0944799804688,
-        0,
-        0,
-        0,
-        1265,
-        0,
-        0
-      ]
-    },
     {
       "date": "2026-12-11",
       "hours": [
@@ -8656,6 +8720,35 @@
         0,
         0
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "hours": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     }
   ],
   "goals": [
@@ -8664,7 +8757,7 @@
       "targetSeconds": 10800,
       "period": "day",
       "status": "pending",
-      "actualSeconds": 9088.777,
+      "actualSeconds": 0,
       "periodTarget": 10800
     }
   ],
