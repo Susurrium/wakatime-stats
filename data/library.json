@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-18T01:14:37.027Z",
+  "fetchedAt": "2026-12-18T07:47:29.007Z",
   "sourceUpdatedAt": "2026-12-17T17:05:20.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
@@ -7893,7 +7893,7 @@
     },
     {
       "date": "2026-12-12",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8026,7 +8026,7 @@
     },
     {
       "date": "2026-12-13",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8139,7 +8139,7 @@
     },
     {
       "date": "2026-12-14",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8264,7 +8264,7 @@
     },
     {
       "date": "2026-12-15",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8361,7 +8361,7 @@
     },
     {
       "date": "2026-12-16",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8490,7 +8490,7 @@
     },
     {
       "date": "2026-12-17",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8603,17 +8603,17 @@
     },
     {
       "date": "2026-12-18",
-      "fetchedAt": "2026-12-18T01:14:37.027Z",
+      "fetchedAt": "2026-12-18T07:47:29.007Z",
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 4452.905
+          "seconds": 4647.515
         }
       ],
       "editors": [
         {
           "name": "Codex CLI",
-          "seconds": 4452.905
+          "seconds": 4647.515
         }
       ],
       "languages": [
@@ -8627,11 +8627,15 @@
         },
         {
           "name": "Other",
-          "seconds": 28.454
+          "seconds": 218.574
         },
         {
           "name": "PowerShell",
           "seconds": 17.614
+        },
+        {
+          "name": "C++",
+          "seconds": 4.49
         }
       ],
       "projects": [
@@ -8641,39 +8645,43 @@
         },
         {
           "name": "new-chat",
-          "seconds": 0
+          "seconds": 181.61
+        },
+        {
+          "name": "new-chat-2",
+          "seconds": 13
         }
       ],
       "operatingSystems": [
         {
           "name": "Windows",
-          "seconds": 4452.905
+          "seconds": 4647.515
         }
       ],
-      "totalSeconds": 4452.905,
+      "totalSeconds": 4647.515,
       "ai": {
-        "ai_additions": 2111,
+        "ai_additions": 2141,
         "ai_deletions": 22,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_input_tokens": 1469608,
-        "ai_output_tokens": 183113,
-        "ai_sessions": 3,
-        "ai_prompt_events_total": 12,
-        "ai_prompt_length_avg": 2084,
-        "ai_prompt_length_avg_per_session": 5608,
+        "ai_input_tokens": 1501376,
+        "ai_output_tokens": 190718,
+        "ai_sessions": 4,
+        "ai_prompt_events_total": 13,
+        "ai_prompt_length_avg": 2536,
+        "ai_prompt_length_avg_per_session": 6195,
         "ai_prompt_length_median_per_session": 7957,
-        "ai_prompt_events_avg_per_session": 4,
+        "ai_prompt_events_avg_per_session": 3,
         "ai_prompt_events_median_per_session": 1,
-        "ai_model_total_cost": 51.290103,
+        "ai_model_total_cost": 51.833562,
         "models": [
           {
             "name": "Codex-Vscode",
-            "lines": 2133,
-            "cost": 51.290103,
-            "input_tokens": 1469608,
-            "output_tokens": 183113,
-            "cached_input_tokens": 14711528
+            "lines": 2163,
+            "cost": 51.833562,
+            "input_tokens": 1501376,
+            "output_tokens": 190718,
+            "cached_input_tokens": 14822888
           }
         ]
       }
@@ -8860,6 +8868,7 @@
         2568.577,
         1128.7069999999999,
         755.621,
+        181.61,
         0,
         0,
         0,
@@ -8871,8 +8880,7 @@
         0,
         0,
         0,
-        0,
-        0,
+        13,
         0,
         0,
         0,
@@ -8890,7 +8898,7 @@
       "targetSeconds": 10800,
       "period": "day",
       "status": "pending",
-      "actualSeconds": 4452.905,
+      "actualSeconds": 4647.515,
       "periodTarget": 10800
     }
   ],
