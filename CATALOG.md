@@ -72,6 +72,16 @@ Total Activity 累计时长，包含所有活动分类与 Other 语言。
 
 [SVG](badges/editors/Q29kZXggQ0xJ/all-time.svg) · [PNG](badges/editors/Q29kZXggQ0xJ/all-time.png)
 
+## Claude Code
+
+编辑器来源 Claude Code 的累计时长。
+
+状态 ready，范围 all-time。
+
+![Claude Code](badges/editors/Q2xhdWRlIENvZGU/all-time.svg)
+
+[SVG](badges/editors/Q2xhdWRlIENvZGU/all-time.svg) · [PNG](badges/editors/Q2xhdWRlIENvZGU/all-time.png)
+
 ## Activity overview
 
 累计全部活动、Coding 与 AI Coding 分类时长。
