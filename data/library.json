@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
-  "fetchedAt": "2026-12-22T03:01:55.585Z",
+  "fetchedAt": "2026-12-22T11:00:48.094Z",
   "sourceUpdatedAt": "2026-12-21T19:38:47.000Z",
   "privacyHash": "de65fae96f3138069d45a745c30c1e574d27355cab5ecc952bbdd98a52f08671",
   "sourceRange": {
@@ -8409,7 +8409,7 @@
     },
     {
       "date": "2026-12-16",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8538,7 +8538,7 @@
     },
     {
       "date": "2026-12-17",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8651,7 +8651,7 @@
     },
     {
       "date": "2026-12-18",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8780,7 +8780,7 @@
     },
     {
       "date": "2026-12-19",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -8889,7 +8889,7 @@
     },
     {
       "date": "2026-12-20",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -9010,7 +9010,7 @@
     },
     {
       "date": "2026-12-21",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
@@ -9135,17 +9135,21 @@
     },
     {
       "date": "2026-12-22",
-      "fetchedAt": "2026-12-22T03:01:55.585Z",
+      "fetchedAt": "2026-12-22T11:00:48.094Z",
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 904.563
+          "seconds": 5412.731
         }
       ],
       "editors": [
         {
           "name": "Codex CLI",
-          "seconds": 893.535
+          "seconds": 5166.147
+        },
+        {
+          "name": "VS Code",
+          "seconds": 235.556
         },
         {
           "name": "Codex Vscode",
@@ -9155,61 +9159,73 @@
       "languages": [
         {
           "name": "Markdown",
-          "seconds": 464.534
+          "seconds": 3932.421
+        },
+        {
+          "name": "JavaScript",
+          "seconds": 623.451
+        },
+        {
+          "name": "Python",
+          "seconds": 448.38
+        },
+        {
+          "name": "Other",
+          "seconds": 237.028
         },
         {
           "name": "PowerShell",
           "seconds": 171.451
-        },
-        {
-          "name": "Python",
-          "seconds": 167.334
-        },
-        {
-          "name": "Other",
-          "seconds": 101.244
         }
       ],
       "projects": [
         {
-          "name": "有机实验",
-          "seconds": 735.012
+          "name": "商务英语",
+          "seconds": 3405.107
         },
         {
-          "name": "商务英语",
-          "seconds": 169.551
+          "name": "有机实验",
+          "seconds": 904.237
+        },
+        {
+          "name": "isecsp-https-susurrium-github-io-blog-3",
+          "seconds": 877.387
+        },
+        {
+          "name": "Unknown Project",
+          "seconds": 226
         }
       ],
       "operatingSystems": [
         {
           "name": "Windows",
-          "seconds": 904.563
+          "seconds": 5412.731
         }
       ],
-      "totalSeconds": 904.563,
+      "totalSeconds": 5412.731,
       "ai": {
-        "ai_additions": 769,
-        "ai_deletions": 3,
+        "ai_additions": 10046,
+        "ai_deletions": 24,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_input_tokens": 570277,
-        "ai_output_tokens": 84463,
-        "ai_sessions": 8,
-        "ai_prompt_events_total": 8,
-        "ai_prompt_length_avg": 5980,
-        "ai_prompt_length_avg_per_session": 6262,
-        "ai_prompt_length_median_per_session": 7957,
-        "ai_prompt_events_avg_per_session": 1,
-        "ai_prompt_events_median_per_session": 1,
-        "ai_model_total_cost": 17.487187,
+        "ai_input_tokens": 19619659,
+        "ai_output_tokens": 1046808,
+        "ai_sessions": 26,
+        "ai_prompt_events_total": 53,
+        "ai_prompt_length_avg": 3301,
+        "ai_prompt_length_avg_per_session": 4623,
+        "ai_prompt_length_median_per_session": 4052,
+        "ai_prompt_events_avg_per_session": 2,
+        "ai_prompt_events_median_per_session": 2,
+        "ai_model_total_cost": 1058.9859190000002,
         "models": [
           {
             "name": "Codex-Vscode",
-            "lines": 772,
-            "cost": 17.345571,
-            "input_tokens": 553575,
-            "output_tokens": 84263,
-            "cached_input_tokens": 4806967
+            "lines": 10070,
+            "cost": 1058.844303,
+            "input_tokens": 19602957,
+            "output_tokens": 1046608,
+            "cached_input_tokens": 328112104
           },
           {
             "name": "GPT",
@@ -9217,6 +9233,14 @@
             "cost": 0.141616,
             "input_tokens": 16702,
             "output_tokens": 200,
+            "cached_input_tokens": 0
+          },
+          {
+            "name": "Antigravity-Desktop",
+            "lines": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
             "cached_input_tokens": 0
           }
         ]
@@ -9411,13 +9435,13 @@
         0,
         0,
         0,
-        169.551,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        183.273,
+        3221.834,
+        226,
+        56.64,
+        112.585,
+        656.671,
+        220.716,
         0,
         0,
         0,
@@ -9434,7 +9458,7 @@
       "targetSeconds": 10800,
       "period": "day",
       "status": "pending",
-      "actualSeconds": 904.563,
+      "actualSeconds": 5412.731,
       "periodTarget": 10800
     }
   ],
