@@ -17,7 +17,7 @@
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(272.5867 253)" fill="#a6b3c1">2</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(313.2333 253)" fill="#a6b3c1">2.5</text>
 <text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="6" transform="translate(353.88 253)" fill="#a6b3c1">3</text>
-<path d="M110 119.6l16.6 0l0 50.4l-16.6 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr83-cls-617"/>
+<path d="M110 119.6l20.4 0l0 50.4l-20.4 0Z" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr83-cls-617"/>
 <path d="M110 175l243.9 0l0 50.4l-243.9 0Z" fill="#34d399" ecmeta_series_index="1" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr83-cls-618"/>
 <path d="M-5 -5l140.6 0l0 24l-140.6 0Z" transform="translate(134.705 61)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr83-cls-616"/>
 <path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(134.705 61)" fill="#38bdf8" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr83-cls-616"/>
