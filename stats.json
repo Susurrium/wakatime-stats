@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "range": "all_time",
-  "fetchedAt": "2026-12-22T18:47:57.920Z",
-  "sourceUpdatedAt": "2026-12-21T19:38:47.000Z",
+  "fetchedAt": "2026-12-22T23:40:28.052Z",
+  "sourceUpdatedAt": "2026-12-22T18:47:58.000Z",
   "metrics": {
     "vscode": {
       "editor": "VS Code",
-      "seconds": 88820.482
+      "seconds": 89056.038
     },
     "codexAi": {
       "editor": "Codex Vscode",
-      "seconds": 540756.261415
+      "seconds": 541086.283415
     }
   }
 }
