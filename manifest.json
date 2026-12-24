@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:25:08.625Z",
-  "sourceUpdatedAt": "2026-12-23T18:56:16.000Z",
+  "generatedAt": "2026-12-24T23:55:12.441Z",
+  "sourceUpdatedAt": "2026-12-24T19:25:10.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-23T15:59:59.000Z",
+    "end": "2026-12-24T15:59:59.000Z",
     "includingToday": false
   },
   "sources": {
@@ -57,7 +57,7 @@
         {
           "theme": "neutral",
           "size": "badge",
-          "width": 186,
+          "width": 178,
           "height": 20,
           "svg": "badges/ai-coding/all-time.svg",
           "png": "badges/ai-coding/all-time.png"
@@ -103,6 +103,25 @@
       ]
     },
     {
+      "id": "badge-editors/Q29kZXggQ0xJ",
+      "title": "Codex CLI",
+      "description": "编辑器来源 Codex CLI 的累计时长。",
+      "group": "badges",
+      "range": "all-time",
+      "status": "ready",
+      "reason": null,
+      "variants": [
+        {
+          "theme": "neutral",
+          "size": "badge",
+          "width": 154,
+          "height": 20,
+          "svg": "badges/editors/Q29kZXggQ0xJ/all-time.svg",
+          "png": "badges/editors/Q29kZXggQ0xJ/all-time.png"
+        }
+      ]
+    },
+    {
       "id": "badge-editors/VlMgQ29kZQ",
       "title": "VS Code",
       "description": "编辑器来源 VS Code 的累计时长。",
@@ -118,25 +137,6 @@
           "height": 20,
           "svg": "badges/editors/VlMgQ29kZQ/all-time.svg",
           "png": "badges/editors/VlMgQ29kZQ/all-time.png"
-        }
-      ]
-    },
-    {
-      "id": "badge-editors/Q29kZXggQ0xJ",
-      "title": "Codex CLI",
-      "description": "编辑器来源 Codex CLI 的累计时长。",
-      "group": "badges",
-      "range": "all-time",
-      "status": "ready",
-      "reason": null,
-      "variants": [
-        {
-          "theme": "neutral",
-          "size": "badge",
-          "width": 160,
-          "height": 20,
-          "svg": "badges/editors/Q29kZXggQ0xJ/all-time.svg",
-          "png": "badges/editors/Q29kZXggQ0xJ/all-time.png"
         }
       ]
     },
@@ -186,7 +186,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -274,7 +274,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -318,7 +318,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -362,7 +362,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -406,13 +406,13 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
           "size": "wide",
           "width": 800,
-          "height": 5230,
+          "height": 5350,
           "svg": "charts/projects/all-time.light.wide.svg",
           "png": "charts/projects/all-time.light.wide.png"
         },
@@ -420,7 +420,7 @@
           "theme": "light",
           "size": "compact",
           "width": 400,
-          "height": 5230,
+          "height": 5350,
           "svg": "charts/projects/all-time.light.compact.svg",
           "png": "charts/projects/all-time.light.compact.png"
         },
@@ -428,7 +428,7 @@
           "theme": "dark",
           "size": "wide",
           "width": 800,
-          "height": 5230,
+          "height": 5350,
           "svg": "charts/projects/all-time.dark.wide.svg",
           "png": "charts/projects/all-time.dark.wide.png"
         },
@@ -436,7 +436,7 @@
           "theme": "dark",
           "size": "compact",
           "width": 400,
-          "height": 5230,
+          "height": 5350,
           "svg": "charts/projects/all-time.dark.compact.svg",
           "png": "charts/projects/all-time.dark.compact.png"
         }
@@ -450,7 +450,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -714,7 +714,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -758,7 +758,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -802,7 +802,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-23; Asia/Shanghai",
+      "subtitle": "Through 2026-12-24; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
