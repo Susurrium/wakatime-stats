@@ -166,7 +166,7 @@
 <path d="M348.1 141.2l11.3 0l0 21.2l-11.3 0Z" fill="rgb(101,176,216)" ecmeta_series_index="0" ecmeta_data_index="142" ecmeta_ssr_type="chart" class="zr45-cls-441"/>
 <path d="M358.9 141.2l11.3 0l0 21.2l-11.3 0Z" fill="rgb(135,191,221)" ecmeta_series_index="0" ecmeta_data_index="143" ecmeta_ssr_type="chart" class="zr45-cls-404"/>
 <path d="M109.8 120.5l11.3 0l0 21.2l-11.3 0Z" fill="rgb(229,233,237)" ecmeta_series_index="0" ecmeta_data_index="144" ecmeta_ssr_type="chart" class="zr45-cls-394"/>
-<path d="M120.6 120.5l11.3 0l0 21.2l-11.3 0Z" fill="rgb(180,211,229)" ecmeta_series_index="0" ecmeta_data_index="145" ecmeta_ssr_type="chart" class="zr45-cls-442"/>
+<path d="M120.6 120.5l11.3 0l0 21.2l-11.3 0Z" fill="rgb(176,210,228)" ecmeta_series_index="0" ecmeta_data_index="145" ecmeta_ssr_type="chart" class="zr45-cls-442"/>
 <path d="M131.4 120.5l11.3 0l0 21.2l-11.3 0Z" fill="rgb(229,233,237)" ecmeta_series_index="0" ecmeta_data_index="146" ecmeta_ssr_type="chart" class="zr45-cls-394"/>
 <path d="M142.3 120.5l11.3 0l0 21.2l-11.3 0Z" fill="rgb(229,233,237)" ecmeta_series_index="0" ecmeta_data_index="147" ecmeta_ssr_type="chart" class="zr45-cls-394"/>
 <path d="M153.1 120.5l11.3 0l0 21.2l-11.3 0Z" fill="rgb(229,233,237)" ecmeta_series_index="0" ecmeta_data_index="148" ecmeta_ssr_type="chart" class="zr45-cls-394"/>
@@ -614,7 +614,7 @@ fill:rgba(111,193,237,1);
 }
 .zr45-cls-442:hover {
 cursor:pointer;
-fill:rgba(198,232,251,1);
+fill:rgba(193,231,250,1);
 }
 .zr45-cls-443:hover {
 cursor:pointer;
