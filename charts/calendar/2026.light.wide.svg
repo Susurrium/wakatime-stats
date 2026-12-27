@@ -474,7 +474,8 @@
 <path d="M744 177l11.5 0l0 20l-11.5 0Z" fill="rgb(148,197,224)" ecmeta_series_index="0" ecmeta_data_index="106" ecmeta_ssr_type="chart" class="zr40-cls-150"/>
 <path d="M744 199l11.5 0l0 20l-11.5 0Z" fill="rgb(172,207,227)" ecmeta_series_index="0" ecmeta_data_index="107" ecmeta_ssr_type="chart" class="zr40-cls-151"/>
 <path d="M744 221l11.5 0l0 20l-11.5 0Z" fill="rgb(193,217,231)" ecmeta_series_index="0" ecmeta_data_index="108" ecmeta_ssr_type="chart" class="zr40-cls-152"/>
-<path d="M744 243l11.5 0l0 20l-11.5 0Z" fill="rgb(126,187,220)" ecmeta_series_index="0" ecmeta_data_index="109" ecmeta_ssr_type="chart" class="zr40-cls-153"/>
+<path d="M744 243l11.5 0l0 20l-11.5 0Z" fill="rgb(122,186,219)" ecmeta_series_index="0" ecmeta_data_index="109" ecmeta_ssr_type="chart" class="zr40-cls-153"/>
+<path d="M757.5 111l11.5 0l0 20l-11.5 0Z" fill="rgb(185,213,230)" ecmeta_series_index="0" ecmeta_data_index="110" ecmeta_ssr_type="chart" class="zr40-cls-145"/>
 <polyline points="68.5 110 68.5 132 68.5 132 68.5 154 68.5 154 68.5 176 55 176 55 198 55 198 55 220 55 220 55 242 55 242 55 264" fill="none" pointer-events="visible" stroke="#54555a" class="zr40-cls-154"/>
 <polyline points="122.5 110 122.5 132 122.5 132 122.5 154 122.5 154 122.5 176 122.5 176 122.5 198 122.5 198 122.5 220 122.5 220 122.5 242 109 242 109 264" fill="none" pointer-events="visible" stroke="#54555a" class="zr40-cls-154"/>
 <polyline points="176.4 110 176.4 132 176.4 132 176.4 154 176.4 154 176.4 176 176.4 176 176.4 198 176.4 198 176.4 220 176.4 220 176.4 242 162.9 242 162.9 264" fill="none" pointer-events="visible" stroke="#54555a" class="zr40-cls-154"/>
@@ -516,7 +517,7 @@
 </g>
 <path d="M-5 -5l200.5 0l0 50l-200.5 0Z" transform="translate(27 21)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr40-cls-155"/>
 <text dominant-baseline="central" text-anchor="start" style="font-size:19px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:bold;" xml:space="preserve" y="9.5" transform="translate(27 21)" fill="#17212b">2026 activity calendar</text>
-<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#536170">110/110 days available; Asia/Shanghai</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif;" xml:space="preserve" y="34.5" transform="translate(27 21)" fill="#536170">111/111 days available; Asia/Shanghai</text>
 <defs>
 <clipPath id="zr40-c0">
 <path d="M3 0L17 0A3 3 0 0 1 20 3L20 137A3 3 0 0 1 17 140L3 140A3 3 0 0 1 0 137L0 3A3 3 0 0 1 3 0Z" transform="matrix(0,-1,1,0,330,329)" fill="#000" class="zr40-cls-156"/>
@@ -959,7 +960,7 @@ fill:rgba(212,238,254,1);
 }
 .zr40-cls-153:hover {
 cursor:pointer;
-fill:rgba(138,205,242,1);
+fill:rgba(134,204,240,1);
 }
 .zr40-cls-154:hover {
 cursor:pointer;
@@ -983,4 +984,4 @@ fill:[object Object];
 ]]>
 
 </style>
-<title id="calendar-title">2026 activity calendar</title><desc id="calendar-description">每天的全部活动小时，空白表示尚无已验证记录。 110/110 days available; Asia/Shanghai </desc></svg>
+<title id="calendar-title">2026 activity calendar</title><desc id="calendar-description">每天的全部活动小时，空白表示尚无已验证记录。 111/111 days available; Asia/Shanghai </desc></svg>
