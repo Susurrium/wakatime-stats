@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:36:23.867Z",
-  "sourceUpdatedAt": "2026-12-27T19:37:56.000Z",
+  "generatedAt": "2026-12-29T02:18:14.515Z",
+  "sourceUpdatedAt": "2026-12-28T18:36:24.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
   "writesOnly": false,
   "sourceRange": {
     "start": "2026-09-08T16:00:00.000Z",
-    "end": "2026-12-27T15:59:59.000Z",
+    "end": "2026-12-28T15:59:59.000Z",
     "includingToday": false
   },
   "sources": {
@@ -114,7 +114,7 @@
         {
           "theme": "neutral",
           "size": "badge",
-          "width": 154,
+          "width": 160,
           "height": 20,
           "svg": "badges/editors/Q29kZXggQ0xJ/all-time.svg",
           "png": "badges/editors/Q29kZXggQ0xJ/all-time.png"
@@ -186,7 +186,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -274,7 +274,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -318,7 +318,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -362,7 +362,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -406,7 +406,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -450,7 +450,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -714,7 +714,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -758,7 +758,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -802,7 +802,7 @@
       "range": "all-time",
       "status": "ready",
       "reason": null,
-      "subtitle": "Through 2026-12-27; Asia/Shanghai",
+      "subtitle": "Through 2026-12-28; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
