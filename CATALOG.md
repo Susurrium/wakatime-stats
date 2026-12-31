@@ -182,15 +182,15 @@ Total Activity 累计时长，包含所有活动分类与 Other 语言。
 
 [SVG](charts/weekdays/last-30-days.light.wide.svg) · [PNG](charts/weekdays/last-30-days.light.wide.png)
 
-## 2026 activity calendar
+## 2027 activity calendar
 
 每天的全部活动小时，空白表示尚无已验证记录。
 
-状态 ready，范围 2026。
+状态 ready，范围 2027。
 
-![2026 activity calendar](charts/calendar/2026.light.wide.svg)
+![2027 activity calendar](charts/calendar/2027.light.wide.svg)
 
-[SVG](charts/calendar/2026.light.wide.svg) · [PNG](charts/calendar/2026.light.wide.png)
+[SVG](charts/calendar/2027.light.wide.svg) · [PNG](charts/calendar/2027.light.wide.png)
 
 ## Activity by hour
 

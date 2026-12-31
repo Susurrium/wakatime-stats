@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T10:14:17.462Z",
+  "generatedAt": "2026-12-31T18:25:25.564Z",
   "sourceUpdatedAt": "2026-12-30T19:25:28.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
@@ -620,45 +620,45 @@
     },
     {
       "id": "calendar",
-      "title": "2026 activity calendar",
+      "title": "2027 activity calendar",
       "description": "每天的全部活动小时，空白表示尚无已验证记录。",
       "group": "activity",
-      "range": "2026",
+      "range": "2027",
       "status": "ready",
       "reason": null,
-      "subtitle": "114/114 days available; Asia/Shanghai",
+      "subtitle": "1/1 days available; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
           "size": "wide",
           "width": 800,
           "height": 360,
-          "svg": "charts/calendar/2026.light.wide.svg",
-          "png": "charts/calendar/2026.light.wide.png"
+          "svg": "charts/calendar/2027.light.wide.svg",
+          "png": "charts/calendar/2027.light.wide.png"
         },
         {
           "theme": "light",
           "size": "compact",
           "width": 400,
           "height": 860,
-          "svg": "charts/calendar/2026.light.compact.svg",
-          "png": "charts/calendar/2026.light.compact.png"
+          "svg": "charts/calendar/2027.light.compact.svg",
+          "png": "charts/calendar/2027.light.compact.png"
         },
         {
           "theme": "dark",
           "size": "wide",
           "width": 800,
           "height": 360,
-          "svg": "charts/calendar/2026.dark.wide.svg",
-          "png": "charts/calendar/2026.dark.wide.png"
+          "svg": "charts/calendar/2027.dark.wide.svg",
+          "png": "charts/calendar/2027.dark.wide.png"
         },
         {
           "theme": "dark",
           "size": "compact",
           "width": 400,
           "height": 860,
-          "svg": "charts/calendar/2026.dark.compact.svg",
-          "png": "charts/calendar/2026.dark.compact.png"
+          "svg": "charts/calendar/2027.dark.compact.svg",
+          "png": "charts/calendar/2027.dark.compact.png"
         }
       ]
     },
@@ -670,7 +670,7 @@
       "range": "recent-hours",
       "status": "ready",
       "reason": null,
-      "subtitle": "2026-12-25 to 2026-12-31; Asia/Shanghai",
+      "subtitle": "2026-12-26 to 2027-01-01; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
