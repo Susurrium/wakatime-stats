@@ -365,7 +365,7 @@
 <path d="M356.4 698l23.6 0l0 19l-23.6 0Z" fill="#344251" stroke="#111820" stroke-width="2" class="zr43-cls-117"/>
 <path d="M356.4 717l23.6 0l0 19l-23.6 0Z" fill="#344251" stroke="#111820" stroke-width="2" class="zr43-cls-117"/>
 <path d="M356.4 736l23.6 0l0 19l-23.6 0Z" fill="#344251" stroke="#111820" stroke-width="2" class="zr43-cls-117"/>
-<path d="M51 197l21.6 0l0 17l-21.6 0Z" fill="rgb(55,165,216)" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr43-cls-118"/>
+<path d="M51 197l21.6 0l0 17l-21.6 0Z" fill="rgb(56,189,248)" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr43-cls-118"/>
 <polyline points="73.6 120 73.6 139 73.6 139 73.6 158 73.6 158 73.6 177 73.6 177 73.6 196 50 196 50 215 50 215 50 234 50 234 50 253" fill="none" pointer-events="visible" stroke="#54555a" class="zr43-cls-119"/>
 <polyline points="167.9 120 167.9 139 167.9 139 167.9 158 167.9 158 167.9 177 167.9 177 167.9 196 167.9 196 167.9 215 167.9 215 167.9 234 167.9 234 167.9 253" fill="none" pointer-events="visible" stroke="#54555a" class="zr43-cls-119"/>
 <polyline points="262.1 120 262.1 139 262.1 139 262.1 158 262.1 158 262.1 177 262.1 177 262.1 196 262.1 196 262.1 215 262.1 215 262.1 234 262.1 234 262.1 253" fill="none" pointer-events="visible" stroke="#54555a" class="zr43-cls-119"/>
@@ -656,7 +656,7 @@ fill:rgba(57,72,89,1);
 }
 .zr43-cls-118:hover {
 cursor:pointer;
-fill:rgba(60,181,237,1);
+fill:rgba(61,207,255,1);
 }
 .zr43-cls-119:hover {
 cursor:pointer;
