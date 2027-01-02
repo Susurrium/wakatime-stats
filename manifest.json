@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T09:55:53.118Z",
+  "generatedAt": "2027-01-02T16:46:57.379Z",
   "sourceUpdatedAt": "2027-01-01T19:09:41.000Z",
   "timezone": "Asia/Shanghai",
   "timeout": 15,
@@ -626,7 +626,7 @@
       "range": "2027",
       "status": "ready",
       "reason": null,
-      "subtitle": "2/2 days available; Asia/Shanghai",
+      "subtitle": "3/3 days available; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
@@ -670,7 +670,7 @@
       "range": "recent-hours",
       "status": "ready",
       "reason": null,
-      "subtitle": "2026-12-27 to 2027-01-02; Asia/Shanghai",
+      "subtitle": "2026-12-28 to 2027-01-03; Asia/Shanghai",
       "variants": [
         {
           "theme": "light",
